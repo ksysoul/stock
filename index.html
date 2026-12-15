@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>실시간 국·미 시황요약 & 용어주석 · 미국시황·일정 · 순환매 · 엘리어트 파동 · 매물대% · 물린주식탈출</title>
+  <title>실시간 국·미 시황요약 & 쉬운비유 · 이번주일정 · 순환매 · 엘리어트 파동 & 다이버전스 · 물린주식탈출</title>
   <style>
     :root {
       --bg: #f1f5f9;
@@ -140,19 +140,7 @@
       padding: 0 20px;
       display: flex;
       flex-direction: column;
-      gap: 7px;
-    }
-
-    .top-stance-banner {
-      background: linear-gradient(90deg, #dbeafe, #ede9fe, #fce7f3);
-      border: 1.5px solid #93c5fd;
-      border-radius: 14px;
-      padding: 11px 16px;
-      text-align: center;
-      font-size: 0.94rem;
-      font-weight: 800;
-      color: #0f172a;
-      box-shadow: var(--shadow);
+      gap: 8px;
     }
 
     .action-guide-line {
@@ -160,27 +148,44 @@
       border: 1.5px solid #f59e0b;
       border-radius: 12px;
       padding: 10px 16px;
-      text-align: left;
-      font-size: 0.89rem;
-      font-weight: 700;
+      text-align: center;
+      font-size: 0.91rem;
+      font-weight: 800;
       color: #78350f;
+      box-shadow: var(--shadow);
+    }
+
+    .schedule-tab-box {
+      background: #ffffff;
+      border: 1.5px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 9px 14px;
+      box-shadow: var(--shadow);
+    }
+
+    .schedule-tab-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
     }
 
     .upcoming-events-strip {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
-      margin-top: 6px;
       align-items: center;
     }
 
     .event-chip {
-      background: #ffffff;
+      background: #fffbeb;
       border: 1px solid #f59e0b;
       color: #78350f;
       border-radius: 999px;
-      padding: 2px 10px;
-      font-size: 0.77rem;
+      padding: 3px 11px;
+      font-size: 0.78rem;
       font-weight: 800;
     }
 
@@ -374,7 +379,7 @@
       padding: 13px 14px;
       font-size: 0.81rem;
       color: #451a03;
-      max-height: 620px;
+      max-height: 660px;
       overflow-y: auto;
     }
 
@@ -486,12 +491,24 @@
       color: #831843;
     }
 
+    /* 초보자용 쉽게 말하면(비유 2줄) 박스 */
+    .easy-analogy-box {
+      background: linear-gradient(135deg, #ecfdf5, #f0fdf4);
+      border: 1.5px solid #34d399;
+      border-radius: 12px;
+      padding: 12px 15px;
+      font-size: 0.87rem;
+      color: #064e3b;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 6px rgba(4, 120, 87, 0.06);
+    }
+
     .weekly-box {
       background: #ffffff;
       border: 1.5px solid #c4b5fd;
       border-radius: 12px;
-      padding: 11px 14px;
-      font-size: 0.85rem;
+      padding: 10px 14px;
+      font-size: 0.84rem;
       color: #2e1065;
     }
 
@@ -531,7 +548,7 @@
       gap: 6px;
       align-items: center;
       margin-bottom: 10px;
-      padding: 8px 12px;
+      padding: 9px 12px;
       border-radius: 12px;
       background: #ffffff;
       border: 1.5px solid #a5b4fc;
@@ -562,16 +579,6 @@
     .m-news-title { font-weight: 900; font-size: 0.89rem; color: var(--text); margin-bottom: 7px; }
 
     .news-btn-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-    .btn-summary {
-      font-size: 0.75rem;
-      padding: 4px 10px;
-      border-radius: 8px;
-      background: #eff6ff;
-      color: #1d4ed8;
-      border: 1px solid #93c5fd;
-      text-decoration: none;
-      font-weight: 800;
-    }
     .btn-link-ext {
       font-size: 0.75rem;
       padding: 4px 10px;
@@ -586,12 +593,39 @@
       gap: 3px;
     }
 
-    .summary-box {
-      margin-top: 8px;
+    /* 원문 기사 아래쪽 2문장 요약 탭 패널 */
+    .bottom-summary-panel {
+      margin-top: 14px;
+      background: #ffffff;
+      border: 1.5px solid #60a5fa;
+      border-radius: 13px;
+      padding: 13px 15px;
+    }
+
+    .bottom-summary-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed #cbd5e1;
+    }
+
+    .two-sent-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+    }
+    @media (max-width: 860px) { .two-sent-list { grid-template-columns: 1fr; } }
+
+    .two-sent-item {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
       padding: 9px 11px;
-      border-radius: 9px;
-      background: #e2e8f0;
-      font-size: 0.8rem;
+      font-size: 0.81rem;
       color: #0f172a;
     }
 
@@ -742,9 +776,36 @@
     .toggle-chip.on { border-color: var(--primary); background: #dbeafe; color: var(--primary); }
 
     .ma-panel {
-      display: flex; flex-wrap: wrap; gap: 8px; align-items: center;
+      display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
       margin-bottom: 10px; padding: 8px 12px; border-radius: 12px;
       background: #ffffff; border: 1.5px solid #bae6fd; font-size: 0.79rem; font-weight: 700;
+    }
+
+    .div-check-wrap {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      padding-left: 8px;
+      border-left: 2px solid #cbd5e1;
+    }
+
+    .div-label-bull {
+      color: #047857;
+      background: #ecfdf5;
+      border: 1px solid #6ee7b7;
+      padding: 2px 8px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .div-label-bear {
+      color: #be123c;
+      background: #fff1f2;
+      border: 1px solid #fda4af;
+      padding: 2px 8px;
+      border-radius: 999px;
+      cursor: pointer;
     }
 
     .chart-box {
@@ -858,8 +919,8 @@
       <div class="brand">
         <div class="mascot">🐱📈</div>
         <div>
-          <h1>🌍 실시간 국·미 시황요약 & 용어주석 · 🇺🇸 미국시황·일정 · 🔄 전섹터 순환매 · 🌊 엘리어트 파동 · 📊 매물대% · 🛟 탈출분석</h1>
-          <div style="font-size:0.75rem; color:var(--muted);">새로고침 시 뉴스 기반 시황 요약 · 퍼센트(%) 밑줄 강조 · 용어 클릭/검색 해석 & 중대 발표 체크</div>
+          <h1>🌍 실시간 국·미 시황요약 & 쉬운비유 · 🗓️ 이번주 발표일정 · 🔄 순환매 · 🌊 엘리어트 파동 & 다이버전스 · 🛟 탈출분석</h1>
+          <div style="font-size:0.75rem; color:var(--muted);">새로고침 시 뉴스 요약 & 쉬운 비유 2줄 · 이번주 발표 예정 일정 탭 · 상승/하락 다이버전스 체크 표시</div>
         </div>
       </div>
 
@@ -873,8 +934,21 @@
   </header>
 
   <div class="top-banner-wrap">
-    <div class="top-stance-banner" id="topStanceBanner">실시간 시장 데이터 동기화 중...</div>
     <div class="action-guide-line" id="todayActionLine">실시간 지수 및 수급 기준 대응 방향 계산 중...</div>
+
+    <div class="schedule-tab-box">
+      <div class="schedule-tab-head">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <strong style="font-size:0.84rem; color:#78350f;">📢 주요 발표·일정 체크</strong>
+          <div class="seg" id="scheduleTabGroup">
+            <button type="button" data-stab="THIS_WEEK" class="active">이번주 발표 예정만</button>
+            <button type="button" data-stab="ALL">전체·정례 체크</button>
+          </div>
+        </div>
+        <span style="font-size:0.75rem; color:var(--muted); font-weight:800;" id="scheduleRangeHint">이번주 발표 일정 필터링 중</span>
+      </div>
+      <div class="upcoming-events-strip" id="upcomingEventsStrip"></div>
+    </div>
   </div>
 
   <div class="shell">
@@ -884,11 +958,11 @@
         <span class="badge" id="liveClock">동기화 대기</span>
       </div>
       <div class="toc-list" id="tocList">
-        <a class="toc-link active" data-sec="sec-market" href="#sec-market"><span>1. 🌍 국·미 시황요약 & 용어주석</span><span>→</span></a>
+        <a class="toc-link active" data-sec="sec-market" href="#sec-market"><span>1. 🌍 국·미 시황요약 & 쉬운비유</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-us" href="#sec-us"><span>1-2. 🇺🇸 미국 시황 & 일정</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-sector" href="#sec-sector"><span>2. 🔄 전섹터 순환매 & 4종목</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-rec" href="#sec-rec"><span>3. ⭐ 오늘/주간/월간추천 & 조건</span><span>→</span></a>
-        <a class="toc-link" data-sec="sec-chart" href="#sec-chart"><span>4. 📊 일/주/월봉 · 엘리어트 파동 · 매물대%</span><span>→</span></a>
+        <a class="toc-link" data-sec="sec-chart" href="#sec-chart"><span>4. 📊 일/주/월봉 · 파동 & 다이버전스</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-ind10" href="#sec-ind10"><span>4-2. 📐 10개 지표 종합의견·수치</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-supply" href="#sec-supply"><span>5. 🚨 수급·변동 주의단서</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-rescue" href="#sec-rescue"><span>6. 🛟 물린주식탈출 & 예상시간</span><span>→</span></a>
@@ -896,7 +970,7 @@
     </aside>
 
     <main class="wrap">
-      <!-- 1. 실시간 국내·미국 종합 시황 요약 + 우측 용어 정리 모음 -->
+      <!-- 1. 실시간 국내·미국 종합 시황 요약 + 쉬운 비유 2줄 + 우측 용어 정리 모음 -->
       <section class="card tone-market" id="sec-market">
         <div class="card-head">
           <h2 class="card-title">🌍 1. 실시간 국내·미국 종합 시황 요약 & 용어 정리 모음 <span class="badge mint" id="marketUpdatedBadge">실시간 기준</span></h2>
@@ -911,6 +985,7 @@
           <div>
             <div class="market-grid" id="marketGrid"></div>
             <div class="news-synth-box" id="newsSynthesisBox"></div>
+            <div class="easy-analogy-box" id="easyAnalogyBox"></div>
             <div class="weekly-box" id="weeklyFlowBox"></div>
           </div>
 
@@ -932,18 +1007,33 @@
         </div>
 
         <div class="keyword-bar" id="todayKeywordBar">
-          <span>🔥 실시간 뉴스 핵심 키워드 추출 중...</span>
+          <span>🔥 주식 영향 핵심 키워드 추출 중...</span>
         </div>
 
-        <div style="font-weight:900; font-size:0.9rem; margin-bottom:6px;">📰 실시간 주요 뉴스 <span class="badge" id="newsCountBadge">집계 중</span></div>
+        <div style="font-weight:900; font-size:0.9rem; margin-bottom:6px;">📰 실시간 원문 뉴스 목록 <span class="badge" id="newsCountBadge">집계 중</span></div>
         <div class="sector-news-tabs" id="sectorNewsTabs"></div>
         <div class="market-news-grid" id="sectorNewsGrid"></div>
+
+        <!-- 원문 기사 아래쪽 2문장 요약 탭 패널 -->
+        <div class="bottom-summary-panel" id="bottomSummaryPanel">
+          <div class="bottom-summary-head">
+            <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+              <strong style="font-size:0.92rem; color:#1e3a8a;">📝 기사 핵심 2문장 요약 탭</strong>
+              <div class="seg" id="twoSentTabGroup">
+                <button type="button" data-tsent="OPEN" class="active">2문장 요약 펼쳐보기</button>
+                <button type="button" data-tsent="CLOSE">접어두기</button>
+              </div>
+            </div>
+            <span style="font-size:0.76rem; color:var(--muted); font-weight:800;">원문 기사별 핵심 내용을 2문장으로 압축 정리</span>
+          </div>
+          <div id="twoSentSummaryBody"></div>
+        </div>
       </section>
 
       <!-- 1-2. 실시간 미국 시황 & 주요 일정 -->
       <section class="card tone-us" id="sec-us">
         <div class="card-head">
-          <h2 class="card-title">🇺🇸 1-2. 실시간 미국·글로벌 시황 & 주요 발표 일정 <span class="badge pink" id="usClockBadge">현재 시각 기준</span></h2>
+          <h2 class="card-title">🇺🇸 1-2. 실시간 미국·글로벌 시황 & 이번주 발표 일정 <span class="badge pink" id="usClockBadge">현재 시각 기준</span></h2>
           <span style="font-size:0.78rem; color:var(--muted); font-weight:800;">노란 용어 클릭 시 우측 용어 정리와 연동</span>
         </div>
 
@@ -1015,7 +1105,7 @@
         </div>
       </section>
 
-      <!-- 4. 일봉 / 주봉 / 월봉 실전차트 + 피보나치 엘리어트 파동 & 국면 분석 + 매물대% -->
+      <!-- 4. 일봉 / 주봉 / 월봉 실전차트 + 피보나치 엘리어트 파동 & 다이버전스 체크 + 매물대% -->
       <section class="card tone-chart" id="sec-chart">
         <div class="chart-quick-search">
           <strong style="font-size:0.82rem; color:#0369a1;">⚡ 차트 바로 검색:</strong>
@@ -1088,6 +1178,12 @@
           <label><input type="checkbox" data-ma="60" /> 60선</label>
           <label><input type="checkbox" data-ma="120" /> 120선</label>
           <label><input type="checkbox" data-ma="240" /> 240선</label>
+
+          <div class="div-check-wrap">
+            <span>다이버전스 표시:</span>
+            <label class="div-label-bull"><input type="checkbox" id="chkBullDiv" checked /> 🔺 상승 다이버전스</label>
+            <label class="div-label-bear"><input type="checkbox" id="chkBearDiv" checked /> 🔻 하락 다이버전스</label>
+          </div>
         </div>
 
         <div class="overlay-toggles" id="chartFeatureToggles">
@@ -1262,6 +1358,13 @@
       }
     ];
 
+    // 주식 시장에 직접 영향을 주는 핵심 키워드 사전
+    const MARKET_IMPACT_KEYWORDS = [
+      "외국인 순매도", "기관 수급", "기준금리", "국채금리", "원/달러 환율",
+      "반도체·HBM", "AI 설비투자", "실적·가이던스", "유가·원자재", "관세·정책",
+      "FOMC", "PCE 물가", "CPI", "비농업 고용", "VIX 변동성", "프로그램 매매"
+    ];
+
     const DEFAULT_CONDITIONS = [
       { key: "weekUp",   label: "최근 1주 반등/상승(+)" },
       { key: "monthUp",  label: "최근 1개월 상승/추세(+)" },
@@ -1311,8 +1414,9 @@
 
     const state = {
       marketScope: "ALL",
+      scheduleTab: "THIS_WEEK",
       newsSector: "전체",
-      openNewsIdx: new Set([0]),
+      twoSentTab: "OPEN",
       activeGlossaryKey: "fomc",
       glossaryQuery: "",
       horizon: "WEEK",
@@ -1330,6 +1434,8 @@
       srDrawMode: null,
       customSRLines: [],
       maChecked: { 5: true, 20: false, 45: false, 60: false, 120: false, 240: false },
+      showBullDiv: true,
+      showBearDiv: true,
       feats: {
         volProfile: true,
         regimeZone: true,
@@ -1360,17 +1466,17 @@
         : "$" + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     };
 
-    // 문자열 내 퍼센트(%) 값에만 밑줄(.pct-u) 적용
-    function underlinePctText(str = "") {
-      return String(str).replace(/([+-]?\d+(?:\.\d+)?\s*%)/g, '<span class="pct-u">$1</span>');
-    }
-
-    // 텍스트 내 주요 용어를 노란색 클릭 버튼(.term-ref)으로 변환
-    function highlightTermsInText(rawText = "") {
-      const escaped = String(rawText)
+    function escapeHtml(raw = "") {
+      return String(raw)
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;");
+    }
+
+    // HTML 태그가 그대로 노출되지 않도록 이스케이프 → 용어 노란 표시 → 퍼센트(%) 밑줄 순서로 1회만 변환
+    function formatRichText(rawText = "") {
+      const cleaned = String(rawText).replace(/<[^>]*>/g, "");
+      let out = escapeHtml(cleaned);
 
       const termRules = [
         { key: "fomc", pattern: /\bFOMC\b|연방공개시장위원회/gi },
@@ -1382,14 +1488,20 @@
         { key: "stfund", pattern: /증시안정펀드/gi }
       ];
 
-      let out = escaped;
       termRules.forEach(rule => {
         out = out.replace(rule.pattern, match => {
           const activeCls = state.activeGlossaryKey === rule.key ? " active" : "";
           return `<span class="term-ref${activeCls}" onclick="focusGlossary('${rule.key}')">${match}</span>`;
         });
       });
+
+      out = out.replace(/([+-]?\d+(?:\.\d+)?\s*%)/g, '<span class="pct-u">$1</span>');
       return out;
+    }
+
+    function underlinePctOnly(rawText = "") {
+      const cleaned = String(rawText).replace(/<[^>]*>/g, "");
+      return escapeHtml(cleaned).replace(/([+-]?\d+(?:\.\d+)?\s*%)/g, '<span class="pct-u">$1</span>');
     }
 
     function formatNowStamp(isoStr = null) {
@@ -1404,10 +1516,33 @@
       const mm = String(target.getMinutes()).padStart(2, "0");
       const ss = String(target.getSeconds()).padStart(2, "0");
       return {
+        dateObj: target,
         dateLabel: `${y}.${m}.${day}(${wd})`,
         timeLabel: `${hh}:${mm}:${ss}`,
         fullLabel: `${y}.${m}.${day}(${wd}) ${hh}:${mm}:${ss}`
       };
+    }
+
+    function getThisWeekBounds(baseDate = new Date()) {
+      const d = new Date(baseDate.getFullYear(), baseDate.getMonth(), baseDate.getDate());
+      const day = d.getDay();
+      const diffToMon = day === 0 ? -6 : 1 - day;
+      const mon = new Date(d);
+      mon.setDate(d.getDate() + diffToMon);
+      const sun = new Date(mon);
+      sun.setDate(mon.getDate() + 6);
+      sun.setHours(23, 59, 59, 999);
+      const fmt = x => `${x.getMonth() + 1}.${String(x.getDate()).padStart(2, "0")}`;
+      return { start: mon, end: sun, label: `${fmt(mon)}(월) ~ ${fmt(sun)}(일)` };
+    }
+
+    function parseLooseDate(str = "", fallbackYear = new Date().getFullYear()) {
+      if (!str) return null;
+      const direct = Date.parse(str);
+      if (Number.isFinite(direct)) return new Date(direct);
+      const m = String(str).match(/(\d{1,2})[./-](\d{1,2})/);
+      if (m) return new Date(fallbackYear, Number(m[1]) - 1, Number(m[2]));
+      return null;
     }
 
     function updateClock(isoStr = null) {
@@ -1437,7 +1572,7 @@
               isUS,
               source: item.source || "실시간 피드",
               pubDate: item.pubDate || formatNowStamp().dateLabel,
-              summary: item.summary || item.description || `${secLabel} 관련 실시간 뉴스입니다.`
+              summary: item.summary || item.description || `${secLabel} 관련 주요 이슈로 단기 수급과 투자심리에 영향을 주는 소식입니다.`
             });
           });
         });
@@ -1451,55 +1586,127 @@
       });
     }
 
-    function extractDynamicKeywords(newsList) {
-      const stopWords = new Set(["증시", "코스피", "코스닥", "미국", "오늘", "이번", "주간", "마감", "출발", "상승", "하락", "급등", "급락", "전망", "발표", "이슈", "관련", "시장", "속보", "단독", "종합"]);
+    // 기사별 핵심 2문장 요약 생성기
+    function buildTwoSentenceSummary(newsItem) {
+      const titleClean = String(newsItem.title || "").replace(/<[^>]*>/g, "").trim();
+      const rawSum = String(newsItem.summary || "").replace(/<[^>]*>/g, "").trim();
+      const parts = rawSum
+        .split(/(?<=[.!?다요])\s+/)
+        .map(s => s.trim())
+        .filter(s => s.length >= 6);
+
+      const s1 = parts[0] && !parts[0].includes("포인트 점검")
+        ? parts[0]
+        : `[${newsItem.sector}] ${titleClean} 이슈가 부각되며 관련 업종 변동성이 확대되고 있습니다.`;
+
+      let s2 = parts[1] || "";
+      if (!s2) {
+        if (/외국인|매도|급락|하락|붕괴/.test(titleClean)) {
+          s2 = "외국인·기관 수급 이탈 여부와 주요 지지선 안착을 먼저 확인한 뒤 분할 대응하는 것이 유리합니다.";
+        } else if (/금리|FOMC|PCE|CPI|연준|인플레/.test(titleClean)) {
+          s2 = "거시 지표 결과에 따라 국채금리와 성장주·수출주 수급 방향이 갈릴 수 있어 발표 전후 변동성에 유의해야 합니다.";
+        } else {
+          s2 = "단기 거래량 동반 여부와 대장주 추세 유지 여부에 따라 순환매 유입 강도가 결정될 전망입니다.";
+        }
+      }
+      return [s1, s2];
+    }
+
+    function extractImpactKeywords(newsList) {
+      const combined = newsList.map(n => `${n.title} ${n.summary}`).join(" ");
+      const matchedImpact = MARKET_IMPACT_KEYWORDS.filter(kw => {
+        const base = kw.split("·")[0].replace(/\s+/g, "");
+        return combined.replace(/\s+/g, "").toLowerCase().includes(base.toLowerCase());
+      });
+
+      const stopWords = new Set(["증시", "코스피", "코스닥", "미국", "오늘", "이번", "주간", "마감", "출발", "상승", "하락", "급등", "급락", "전망", "발표", "이슈", "관련", "시장", "속보", "단독", "종합", "뉴스", "다음"]);
       const counts = new Map();
       newsList.forEach(n => {
         const tokens = String(n.title || "").replace(/[^\w가-힣\s]/g, " ").split(/\s+/);
         tokens.forEach(t => {
           const w = t.trim();
-          if (w.length >= 2 && !stopWords.has(w)) {
-            counts.set(w, (counts.get(w) || 0) + 1);
-          }
+          if (w.length >= 2 && !stopWords.has(w)) counts.set(w, (counts.get(w) || 0) + 1);
         });
       });
-      return Array.from(counts.entries())
+
+      const newsTop = Array.from(counts.entries())
         .sort((a, b) => b[1] - a[1])
         .slice(0, 6)
         .map(([w]) => w);
+
+      const coreMacro = ["외국인 수급", "원/달러 환율", "국채금리", "반도체·HBM", "AI 설비투자", "실적·가이던스", "FOMC·물가", "유가·원자재"];
+      const merged = [...new Set([...matchedImpact, ...newsTop, ...coreMacro])];
+      return merged.slice(0, 12);
     }
 
-    function buildUpcomingKeyEvents(m, allNews) {
+    function buildWeeklyAndAllEvents(m, allNews) {
       const stamp = formatNowStamp(m.updatedAt);
+      const bounds = getThisWeekBounds(stamp.dateObj);
       const fromApi = Array.isArray(m.events) ? m.events : [];
-      const fromNews = allNews.filter(n => /FOMC|PCE|CPI|고용|금리|연준|실적|발표|일정|국채|환율/i.test(`${n.title} ${n.summary}`));
+      const fromNews = allNews.filter(n => /FOMC|PCE|CPI|고용|금리|연준|실적|발표|일정|국채|환율|배당|선물/i.test(`${n.title} ${n.summary}`));
 
-      const merged = [];
+      const items = [];
       fromApi.forEach(ev => {
-        merged.push({
+        const rawDate = ev.pubDate || ev.date || ev.time || "";
+        const parsed = parseLooseDate(rawDate, stamp.dateObj.getFullYear());
+        const isThisWeek = parsed ? (parsed >= bounds.start && parsed <= bounds.end) : true;
+        items.push({
           label: ev.title || ev.name || ev.label || "주요 경제 일정",
-          date: ev.pubDate || ev.date || ev.time || stamp.dateLabel
-        });
-      });
-      fromNews.slice(0, 4).forEach(n => {
-        merged.push({
-          label: n.title,
-          date: n.pubDate || stamp.dateLabel
+          date: rawDate || "이번주 예정",
+          isThisWeek
         });
       });
 
-      const baselineWatch = [
-        { label: "미국 FOMC 금리·경제전망 체크", date: "정례 일정 확인" },
-        { label: "미국 PCE / CPI 물가 발표 체크", date: "월간 일정 확인" },
-        { label: "미국 비농업 고용(NFP) 지표 체크", date: "월초 일정 확인" }
+      fromNews.slice(0, 4).forEach(n => {
+        const parsed = parseLooseDate(n.pubDate, stamp.dateObj.getFullYear());
+        const isThisWeek = parsed ? (parsed >= bounds.start && parsed <= bounds.end) : true;
+        items.push({
+          label: n.title,
+          date: n.pubDate || stamp.dateLabel,
+          isThisWeek
+        });
+      });
+
+      const weekDefaults = [
+        { label: "미국 주요 물가(PCE·CPI) 및 소비 지표 발표 체크", date: `이번주 (${bounds.label})`, isThisWeek: true },
+        { label: "연준(Fed) 위원 발언 및 FOMC 통화정책 기조 점검", date: `이번주 (${bounds.label})`, isThisWeek: true },
+        { label: "국내외 주간 신규 실업수당·제조업 PMI 지표 확인", date: `이번주 (${bounds.label})`, isThisWeek: true }
       ];
 
-      baselineWatch.forEach(bw => {
-        const hasSame = merged.some(x => x.label.toLowerCase().includes(bw.label.slice(3, 7).toLowerCase()));
-        if (!hasSame) merged.push(bw);
+      weekDefaults.forEach(wd => {
+        if (items.filter(x => x.isThisWeek).length < 3) items.push(wd);
       });
 
-      return merged.slice(0, 5);
+      items.push({ label: "미국 비농업 고용지표(NFP) 월간 정례 체크", date: "매월 첫째주 금요일", isThisWeek: false });
+      items.push({ label: "분기 선물·옵션 만기 및 실적 시즌 가이던스 점검", date: "정례 일정", isThisWeek: false });
+
+      return { bounds, items };
+    }
+
+    function buildBeginnerAnalogy(kPct, qPct, nPct, fx) {
+      const isWeak = (kPct !== null && kPct <= -1.0) || (nPct !== null && nPct <= -0.8);
+      const isStrong = (kPct !== null && kPct >= 1.2) || (qPct !== null && qPct >= 1.5);
+
+      if (isWeak) {
+        return `
+          <div style="font-weight:900; font-size:0.93rem; margin-bottom:5px;">💡 쉽게 말하면 (초보자용 오늘 시황 비유)</div>
+          <div>1. <strong>간밤 미국이라는 큰형님이 감기 기운을 보이자, 오늘 우리 시장도 덩달아 몸을 사리며 대형주 위주로 짐을 덜어내는 분위기예요.</strong></div>
+          <div style="margin-top:3px;">2. <strong>소나기가 강하게 내릴 때는 우산 없이 뛰어나가기보다, 처마 밑에서 비가 잦아드는지(외국인 매도 진정) 확인한 뒤 천천히 발을 내딛는 게 안전합니다.</strong></div>
+        `;
+      }
+      if (isStrong) {
+        return `
+          <div style="font-weight:900; font-size:0.93rem; margin-bottom:5px;">💡 쉽게 말하면 (초보자용 오늘 시황 비유)</div>
+          <div>1. <strong>시장에 따뜻한 봄바람(매수세)이 불면서 그동안 눌려 있던 인기 종목들부터 차례대로 기지개를 켜는 날이에요.</strong></div>
+          <div style="margin-top:3px;">2. <strong>이미 출발한 버스를 무리해서 뛰어 타기보다, 다음 정류장(눌림목 지지선)에서 천천히 올라타는 전략이 훨씬 마음 편합니다.</strong></div>
+        `;
+      }
+      const fxNote = fx ? `환율(${fx.val})과 ` : "";
+      return `
+        <div style="font-weight:900; font-size:0.93rem; margin-bottom:5px;">💡 쉽게 말하면 (초보자용 오늘 시황 비유)</div>
+        <div>1. <strong>전체 시장이 한쪽으로 크게 달리기보다는, ${fxNote}뉴스에 따라 잘나가는 반과 쉬어가는 반이 나뉘는 '눈치보기 장세'예요.</strong></div>
+        <div style="margin-top:3px;">2. <strong>운동장 전체를 쫓아다니기보다 오늘 돈이 실제로 모이는 섹터 1~2곳만 골라 차분히 지켜보는 게 유리합니다.</strong></div>
+      `;
     }
 
     function buildDynamicMarketNarratives(m, allNews) {
@@ -1516,71 +1723,47 @@
       const kPct = kospi ? parsePctFromChg(kospi.chg) : null;
       const qPct = kosdaq ? parsePctFromChg(kosdaq.chg) : null;
       const nPct = nasdaq ? parsePctFromChg(nasdaq.chg) : null;
-      const sPct = sp500 ? parsePctFromChg(sp500.chg) : null;
 
-      const parts = [];
-      if (kospi) parts.push(`코스피 <span class='big-num'>${kospi.val}</span> (${underlinePctText(kospi.chg || "")})`);
-      if (kosdaq) parts.push(`코스닥 <span class='big-num'>${kosdaq.val}</span> (${underlinePctText(kosdaq.chg || "")})`);
-      if (nasdaq) parts.push(`나스닥 ${nasdaq.val} (${underlinePctText(nasdaq.chg || "")})`);
-      if (sp500) parts.push(`S&P 500 ${sp500.val} (${underlinePctText(sp500.chg || "")})`);
-
-      const stanceHtml = parts.length
-        ? `🧭 <strong>${stamp.fullLabel} 실시간 시황 스탠스:</strong> ${parts.join(" · ")}`
-        : `🧭 <strong>${stamp.fullLabel} 실시간 시황 동기화:</strong> 최신 뉴스 및 지수 피드를 반영했습니다.`;
-
-      let strategyCore = "";
+      let oneLineAction = "";
       if ((kPct !== null && kPct >= 1.5) || (qPct !== null && qPct >= 2.0)) {
-        strategyCore = `지수 반등 탄력이 살아 있는 구간입니다. 급등 추격보다는 <strong>매물대(%) 지지선·파동 국면과 거래량</strong>을 확인하며 분할 대응하세요.`;
+        oneLineAction = `🎯 ${stamp.dateLabel} 실시간 대응 방향: 지수 반등 탄력이 유효하나 급등 추격은 자제하고 매물대(%) 지지선과 거래량 안착을 확인하며 분할 대응하세요.`;
       } else if ((kPct !== null && kPct <= -1.2) || (nPct !== null && nPct <= -1.2)) {
-        strategyCore = `지수 변동성이 커진 구간입니다. 성급한 추매보다 <strong>지지선 안착 및 조정 파동 마무리 신호</strong>를 확인하며 비중을 관리하세요.`;
+        oneLineAction = `🎯 ${stamp.dateLabel} 실시간 대응 방향: 변동성 확대 구간이므로 성급한 추매보다 지지선 안착과 외국인 수급 둔화를 확인하며 비중을 관리하세요.`;
       } else {
-        strategyCore = `방향성 탐색 구간이므로 <strong>순환매 유입 섹터와 주요 발표 전후 변동성</strong>을 함께 점검하며 선별 접근하세요.`;
+        oneLineAction = `🎯 ${stamp.dateLabel} 실시간 대응 방향: 방향성 탐색 장세이므로 순환매 유입 섹터 중심의 선별 접근과 이번주 주요 지표 발표 전후 비중 조절을 권장합니다.`;
       }
 
-      const upcomingEvents = buildUpcomingKeyEvents(m, allNews);
-      const eventChipsHtml = upcomingEvents.map(ev =>
-        `<span class="event-chip">🗓️ [${ev.date}] ${highlightTermsInText(ev.label)}</span>`
-      ).join("");
+      const krNews = allNews.filter(n => !n.isUS).slice(0, 2);
+      const usNews = allNews.filter(n => n.isUS).slice(0, 2);
+      const fallbackNews = allNews.slice(0, 2);
 
-      const actionSentence = `
-        <div>🎯 <strong>${stamp.dateLabel} 실시간 대응 방향:</strong> ${strategyCore}</div>
-        <div class="upcoming-events-strip">
-          <span style="font-size:0.78rem; font-weight:900; color:#92400e;">📢 주요 발표·일정 체크:</span>
-          ${eventChipsHtml}
-        </div>
-      `;
-
-      const krNews = allNews.filter(n => !n.isUS).slice(0, 3);
-      const usNews = allNews.filter(n => n.isUS).slice(0, 3);
-      const fallbackNews = allNews.slice(0, 4);
-
-      const krNewsSummary = (krNews.length ? krNews : fallbackNews.slice(0, 2))
-        .map(n => `• <strong>[${n.source}]</strong> ${highlightTermsInText(underlinePctText(n.title))} — ${highlightTermsInText(underlinePctText(n.summary))}`)
+      const krNewsBullets = (krNews.length ? krNews : fallbackNews)
+        .map(n => `• <strong>[${escapeHtml(n.source)}]</strong> ${formatRichText(n.title)}`)
         .join("<br/>");
 
-      const usNewsSummary = (usNews.length ? usNews : fallbackNews.slice(0, 2))
-        .map(n => `• <strong>[${n.source}]</strong> ${highlightTermsInText(underlinePctText(n.title))} — ${highlightTermsInText(underlinePctText(n.summary))}`)
+      const usNewsBullets = (usNews.length ? usNews : fallbackNews)
+        .map(n => `• <strong>[${escapeHtml(n.source)}]</strong> ${formatRichText(n.title)}`)
         .join("<br/>");
 
       const krLine = `
         <li>
-          <strong>국내 시황 뉴스 요약:</strong>
-          ${kospi ? `코스피 ${kospi.val} (${underlinePctText(kospi.chg || "")})` : "국내 지수 동기화 중"}${kosdaq ? `, 코스닥 ${kosdaq.val} (${underlinePctText(kosdaq.chg || "")})` : ""}${fx ? `, 원/달러 ${fx.val} (${underlinePctText(fx.chg || "")})` : ""}
-          <div style="margin-top:4px; color:#0f172a;">${krNewsSummary || "새로고침 시 국내 증시 관련 뉴스가 요약됩니다."}</div>
+          <strong>국내 시황 요약:</strong>
+          ${kospi ? `코스피 ${escapeHtml(kospi.val)} (${underlinePctOnly(kospi.chg || "")})` : "국내 지수 동기화 중"}${kosdaq ? `, 코스닥 ${escapeHtml(kosdaq.val)} (${underlinePctOnly(kosdaq.chg || "")})` : ""}${fx ? `, 원/달러 ${escapeHtml(fx.val)} (${underlinePctOnly(fx.chg || "")})` : ""}
+          <div style="margin-top:4px; color:#0f172a;">${krNewsBullets || "새로고침 시 국내 증시 핵심 뉴스가 표시됩니다."}</div>
         </li>
       `;
 
       const usIdxText = (nasdaq || sp500 || dow)
         ? `${[
-            nasdaq ? `나스닥 ${nasdaq.val} (${underlinePctText(nasdaq.chg || "")})` : "",
-            sp500 ? `S&P 500 ${sp500.val} (${underlinePctText(sp500.chg || "")})` : "",
-            dow ? `다우 ${dow.val} (${underlinePctText(dow.chg || "")})` : ""
+            nasdaq ? `나스닥 ${escapeHtml(nasdaq.val)} (${underlinePctOnly(nasdaq.chg || "")})` : "",
+            sp500 ? `S&P 500 ${escapeHtml(sp500.val)} (${underlinePctOnly(sp500.chg || "")})` : "",
+            dow ? `다우 ${escapeHtml(dow.val)} (${underlinePctOnly(dow.chg || "")})` : ""
           ].filter(Boolean).join(" · ")}. `
         : "";
 
       const usLine = `
         🇺🇸 <strong>미국 시황 뉴스 요약 (${stamp.fullLabel} 반영):</strong> ${usIdxText}
-        <div style="margin-top:4px;">${usNewsSummary || "새로고침 시 미국 증시·연준·물가 관련 뉴스가 요약됩니다."}</div>
+        <div style="margin-top:4px;">${usNewsBullets || "새로고침 시 미국 증시 핵심 뉴스가 표시됩니다."}</div>
       `;
 
       const synthHtml = `
@@ -1591,36 +1774,41 @@
         <div class="us-inline-synth">${usLine}</div>
       `;
 
+      const analogyHtml = buildBeginnerAnalogy(kPct, qPct, nPct, fx);
+
       const weeklyHtml = `
-        📅 <strong>${stamp.dateLabel} 주요 이벤트·용어 체크:</strong> 뉴스 및 일정에서 <span class="term-ref" onclick="focusGlossary('fomc')">FOMC</span>, <span class="term-ref" onclick="focusGlossary('pce')">PCE 물가</span>, <span class="term-ref" onclick="focusGlossary('cpi')">CPI</span>, <span class="term-ref" onclick="focusGlossary('vix')">VIX</span>, <span class="term-ref" onclick="focusGlossary('sidecar')">사이드카</span>, <span class="term-ref" onclick="focusGlossary('stfund')">증시안정펀드</span> 키워드를 눌러 결과별 예상 흐름을 확인하세요.
+        📅 <strong>${stamp.dateLabel} 용어 빠른 확인:</strong> <span class="term-ref" onclick="focusGlossary('fomc')">FOMC</span> · <span class="term-ref" onclick="focusGlossary('pce')">PCE 물가</span> · <span class="term-ref" onclick="focusGlossary('cpi')">CPI</span> · <span class="term-ref" onclick="focusGlossary('vix')">VIX</span> · <span class="term-ref" onclick="focusGlossary('sidecar')">사이드카</span> · <span class="term-ref" onclick="focusGlossary('stfund')">증시안정펀드</span> (클릭 시 우측 해석 이동)
       `;
+
+      const schedData = buildWeeklyAndAllEvents(m, allNews);
+      const thisWeekEvents = schedData.items.filter(x => x.isThisWeek);
 
       const usBriefingHtml = `
         <div class="us-period-box">
-          <div style="font-weight:900; color:#be185d; margin-bottom:5px;">📌 실시간 미국 시황 뉴스 브리핑 (${stamp.fullLabel})</div>
+          <div style="font-weight:900; color:#be185d; margin-bottom:5px;">📌 실시간 미국 시황 브리핑 (${stamp.fullLabel})</div>
           <div>${usLine}</div>
         </div>
         <div class="us-period-box" style="background:#fffbeb; border-color:#fcd34d;">
           <div style="font-weight:900; color:#92400e; margin-bottom:5px;">🧭 핵심 지표 해석 포인트 (클릭 시 우측 상세 이동)</div>
           <div>
-            • <span class="term-ref" onclick="focusGlossary('pce')">PCE 물가</span> & <span class="term-ref" onclick="focusGlossary('cpi')">CPI</span>: 예상보다 높으면 금리 인하 기대 약화, 낮으면 완화 기대 강화<br/>
-            • <span class="term-ref" onclick="focusGlossary('fomc')">FOMC</span> & <span class="term-ref" onclick="focusGlossary('vix')">VIX</span>: 정책 기조 멘트와 변동성지수 진정 여부를 함께 확인
+            • <span class="term-ref" onclick="focusGlossary('pce')">PCE 물가</span> & <span class="term-ref" onclick="focusGlossary('cpi')">CPI</span>: 예상 상회 시 금리 인하 기대 약화, 하회 시 완화 기대 강화<br/>
+            • <span class="term-ref" onclick="focusGlossary('fomc')">FOMC</span> & <span class="term-ref" onclick="focusGlossary('vix')">VIX</span>: 연준 스탠스와 변동성지수 안정 여부를 함께 점검
           </div>
         </div>
       `;
 
       const usCalHtml = `
-        <div style="font-weight:900; font-size:0.92rem; color:#831843; margin-bottom:7px;">🗓️ 실시간 주요 발표·일정 & 관련 뉴스 (${stamp.dateLabel} 기준)</div>
+        <div style="font-weight:900; font-size:0.92rem; color:#831843; margin-bottom:7px;">🗓️ 이번주 발표 예정 일정 (${schedData.bounds.label})</div>
         <div class="us-cal-list">
-          ${upcomingEvents.map((ev, i) => `
+          ${thisWeekEvents.map((ev, i) => `
             <div class="us-cal-item ${i === 0 ? "imp-high" : ""}">
-              <strong>${ev.date}</strong> · <strong>${highlightTermsInText(ev.label)}</strong>
+              <strong>${escapeHtml(ev.date)}</strong> · <strong>${formatRichText(ev.label)}</strong>
             </div>
           `).join("")}
         </div>
       `;
 
-      return { stanceHtml, actionSentence, synthHtml, weeklyHtml, usBriefingHtml, usCalHtml };
+      return { oneLineAction, schedData, synthHtml, analogyHtml, weeklyHtml, usBriefingHtml, usCalHtml };
     }
 
     function renderGlossaryMargin() {
@@ -1636,7 +1824,7 @@
       });
 
       if (!filtered.length) {
-        $("glossaryList").innerHTML = `<div class="glossary-item">검색어 "${state.glossaryQuery}"에 맞는 용어가 없습니다. 전체 버튼을 눌러보세요.</div>`;
+        $("glossaryList").innerHTML = `<div class="glossary-item">검색어 "${escapeHtml(state.glossaryQuery)}"에 맞는 용어가 없습니다. 전체 버튼을 눌러보세요.</div>`;
         return;
       }
 
@@ -1685,9 +1873,21 @@
       const allNews = collectAllLiveNews(m.newsBySector);
       const nar = buildDynamicMarketNarratives(m, allNews);
 
-      $("topStanceBanner").innerHTML = nar.stanceHtml;
-      $("todayActionLine").innerHTML = nar.actionSentence;
+      $("todayActionLine").innerHTML = formatRichText(nar.oneLineAction);
+
+      const filteredEvents = state.scheduleTab === "THIS_WEEK"
+        ? nar.schedData.items.filter(x => x.isThisWeek)
+        : nar.schedData.items;
+      $("scheduleRangeHint").textContent = state.scheduleTab === "THIS_WEEK"
+        ? `이번주 범위: ${nar.schedData.bounds.label} (${filteredEvents.length}건)`
+        : `전체·정례 일정 (${filteredEvents.length}건)`;
+
+      $("upcomingEventsStrip").innerHTML = filteredEvents.length
+        ? filteredEvents.map(ev => `<span class="event-chip">🗓️ [${escapeHtml(ev.date)}] ${formatRichText(ev.label)}</span>`).join("")
+        : `<span class="event-chip">이번주 등록된 주요 일정이 없습니다.</span>`;
+
       $("newsSynthesisBox").innerHTML = nar.synthHtml;
+      $("easyAnalogyBox").innerHTML = nar.analogyHtml;
       $("weeklyFlowBox").innerHTML = nar.weeklyHtml;
       $("usLiveBriefingCol").innerHTML = nar.usBriefingHtml;
       $("usLiveCalendarCol").innerHTML = nar.usCalHtml;
@@ -1699,62 +1899,71 @@
       $("marketGrid").innerHTML = idxs.length
         ? idxs.map(i => `
             <div class="idx-box">
-              <div class="idx-name">${i.name} ${i.us ? '<span class="badge purple">미국</span>' : '<span class="badge">국내</span>'}</div>
-              <div class="idx-val"><span class="big-num">${i.val}</span></div>
-              <div class="${i.up ? "up" : "down"}" style="font-size:0.82rem; font-weight:900;">${i.up ? "▲" : "▼"} ${underlinePctText(i.chg || "")}</div>
-              ${i.weekChg ? `<div style="font-size:0.75rem; color:#475569; margin-top:4px;">${underlinePctText(i.weekChg)}</div>` : ""}
+              <div class="idx-name">${escapeHtml(i.name)} ${i.us ? '<span class="badge purple">미국</span>' : '<span class="badge">국내</span>'}</div>
+              <div class="idx-val"><span class="big-num">${escapeHtml(i.val)}</span></div>
+              <div class="${i.up ? "up" : "down"}" style="font-size:0.82rem; font-weight:900;">${i.up ? "▲" : "▼"} ${underlinePctOnly(i.chg || "")}</div>
+              ${i.weekChg ? `<div style="font-size:0.75rem; color:#475569; margin-top:4px;">${underlinePctOnly(i.weekChg)}</div>` : ""}
             </div>
           `).join("")
         : `<div class="idx-box" style="grid-column:1/-1;">실시간 지수 데이터를 불러오는 중입니다. 새로고침 버튼을 눌러 최신 지수를 받아오세요.</div>`;
 
-      const kws = extractDynamicKeywords(allNews);
-      $("todayKeywordBar").innerHTML = `<span>🔥 실시간 뉴스 핵심 키워드:</span>` + (kws.length
-        ? kws.map((k, i) => `<span class="badge ${["", "mint", "purple", "pink", "amber", "neutral"][i % 6]}">${k}</span>`).join("")
-        : `<span class="badge neutral">실시간 피드 대기</span>`);
+      const kws = extractImpactKeywords(allNews);
+      $("todayKeywordBar").innerHTML = `<span>🔥 주식 영향 핵심 키워드:</span>` +
+        kws.map((k, i) => `<span class="badge ${["", "mint", "purple", "pink", "amber", "neutral"][i % 6]}">${escapeHtml(k)}</span>`).join("");
 
       const newsMap = (m.newsBySector && typeof m.newsBySector === "object") ? m.newsBySector : {};
       const secKeys = ["전체", ...Object.keys(newsMap).filter(k => k !== "전체")];
       if (!secKeys.includes(state.newsSector)) state.newsSector = "전체";
 
       $("sectorNewsTabs").innerHTML = secKeys.map(k => `
-        <button class="snews-tab ${k === state.newsSector ? "active" : ""}" onclick="selectNewsSector('${k.replace(/'/g, "\\'")}')">${k}</button>
+        <button class="snews-tab ${k === state.newsSector ? "active" : ""}" onclick="selectNewsSector('${k.replace(/'/g, "\\'")}')">${escapeHtml(k)}</button>
       `).join("");
 
       const list = state.newsSector === "전체"
         ? allNews
         : (Array.isArray(newsMap[state.newsSector]) ? newsMap[state.newsSector] : []);
 
-      $("newsCountBadge").textContent = `실시간 ${list.length}건`;
+      $("newsCountBadge").textContent = `원문 ${list.length}건`;
       $("sectorNewsGrid").innerHTML = list.length
         ? list.map((n, idx) => {
-            const isOpen = state.openNewsIdx.has(idx);
             const safeUrl = (n.url && /^https?:\/\//i.test(n.url))
               ? n.url
               : `https://search.naver.com/search.naver?where=news&query=${encodeURIComponent(n.title)}`;
             return `
               <div class="m-news-card">
                 <div style="display:flex; justify-content:space-between; align-items:center; font-size:0.74rem; color:var(--muted); margin-bottom:4px;">
-                  <span><strong>#${idx + 1} [${n.sector}]</strong> ${n.source} ${n.isUS ? "· 🇺🇸 미국" : "· 🇰🇷 국내"}</span>
-                  <span>${n.pubDate || formatNowStamp().dateLabel}</span>
+                  <span><strong>#${idx + 1} [${escapeHtml(n.sector)}]</strong> ${escapeHtml(n.source)} ${n.isUS ? "· 🇺🇸 미국" : "· 🇰🇷 국내"}</span>
+                  <span>${escapeHtml(n.pubDate || formatNowStamp().dateLabel)}</span>
                 </div>
-                <div class="m-news-title">${highlightTermsInText(underlinePctText(n.title))}</div>
+                <div class="m-news-title">${formatRichText(n.title)}</div>
                 <div class="news-btn-row">
-                  <button type="button" class="btn-summary" onclick="toggleNewsSummary(${idx})">${isOpen ? "요약 닫기 ▲" : "요약 보기 ▼"}</button>
                   <a class="btn-link-ext" href="${safeUrl}" target="_blank" rel="noopener noreferrer">📰 기사 원문 보기 ↗</a>
                 </div>
-                ${isOpen ? `<div class="summary-box"><strong>📌 요약:</strong> ${highlightTermsInText(underlinePctText(n.summary))}</div>` : ""}
               </div>
             `;
           }).join("")
         : `<div class="m-news-card" style="grid-column:1/-1;">실시간 뉴스가 아직 수신되지 않았습니다. 새로고침으로 최신 피드를 불러오세요.</div>`;
+
+      // 원문 기사 아래쪽 2문장 요약 탭 본문 렌더링
+      if (state.twoSentTab === "CLOSE") {
+        $("twoSentSummaryBody").innerHTML = `<div style="font-size:0.8rem; color:var(--muted);">'2문장 요약 펼쳐보기' 탭을 누르면 원문 기사별 핵심 2문장 요약을 확인할 수 있습니다.</div>`;
+      } else {
+        $("twoSentSummaryBody").innerHTML = list.length
+          ? `<div class="two-sent-list">` + list.slice(0, 8).map((n, idx) => {
+              const [s1, s2] = buildTwoSentenceSummary(n);
+              return `
+                <div class="two-sent-item">
+                  <div style="font-weight:900; color:#1d4ed8; margin-bottom:4px;">#${idx + 1} [${escapeHtml(n.sector)}] ${escapeHtml(n.source)}</div>
+                  <div>1) ${formatRichText(s1)}</div>
+                  <div style="margin-top:3px; color:#334155;">2) ${formatRichText(s2)}</div>
+                </div>
+              `;
+            }).join("") + `</div>`
+          : `<div style="font-size:0.8rem; color:var(--muted);">요약할 기사가 아직 수신되지 않았습니다.</div>`;
+      }
     }
 
     window.selectNewsSector = k => { state.newsSector = k; renderMarketSection(); };
-    window.toggleNewsSummary = idx => {
-      if (state.openNewsIdx.has(idx)) state.openNewsIdx.delete(idx);
-      else state.openNewsIdx.add(idx);
-      renderMarketSection();
-    };
 
     function getFilteredPool() {
       return state.stocksPool.filter(s => Boolean(s.us) === state.includeUS);
@@ -2065,6 +2274,41 @@
       return arr;
     }
 
+    // 상승 다이버전스(가격 저점 하락 + RSI 저점 상승) & 하락 다이버전스(가격 고점 상승 + RSI 고점 하락) 탐색
+    function detectDivergences(slice) {
+      const n = slice?.length || 0;
+      if (n < 10) return { bull: [], bear: [] };
+
+      const lows = [];
+      const highs = [];
+      for (let i = 2; i < n - 2; i++) {
+        if (slice[i].low <= slice[i - 1].low && slice[i].low <= slice[i + 1].low && slice[i].low <= slice[i - 2].low && slice[i].low <= slice[i + 2].low) {
+          lows.push({ idx: i, price: slice[i].low, rsi: slice[i].rsi ?? 50, date: slice[i].date });
+        }
+        if (slice[i].high >= slice[i - 1].high && slice[i].high >= slice[i + 1].high && slice[i].high >= slice[i - 2].high && slice[i].high >= slice[i + 2].high) {
+          highs.push({ idx: i, price: slice[i].high, rsi: slice[i].rsi ?? 50, date: slice[i].date });
+        }
+      }
+
+      const bull = [];
+      for (let i = 1; i < lows.length; i++) {
+        const a = lows[i - 1], b = lows[i];
+        if (b.idx - a.idx >= 4 && b.price < a.price * 0.996 && b.rsi > a.rsi + 2.5) {
+          bull.push({ from: a, to: b });
+        }
+      }
+
+      const bear = [];
+      for (let i = 1; i < highs.length; i++) {
+        const a = highs[i - 1], b = highs[i];
+        if (b.idx - a.idx >= 4 && b.price > a.price * 1.004 && b.rsi < a.rsi - 2.5) {
+          bear.push({ from: a, to: b });
+        }
+      }
+
+      return { bull: bull.slice(-2), bear: bear.slice(-2) };
+    }
+
     function computeVolumeProfile(slice, bins = 8) {
       if (!slice || slice.length < 2) return [];
       let lo = Infinity, hi = -Infinity;
@@ -2201,9 +2445,16 @@
       };
     }
 
-    function renderWaveAnalysisBox(info) {
+    function renderWaveAnalysisBox(info, divs) {
       $("waveRegimeBadge").textContent = info.badgeText;
       $("waveRegimeBadge").className = `badge ${info.badgeCls}`;
+      const bullTxt = state.showBullDiv
+        ? (divs.bull.length ? `감지 ${divs.bull.length}건 (${divs.bull[divs.bull.length - 1].to.date} 저점 반등 힌트)` : "현재 구간 없음")
+        : "숨김 처리됨";
+      const bearTxt = state.showBearDiv
+        ? (divs.bear.length ? `감지 ${divs.bear.length}건 (${divs.bear[divs.bear.length - 1].to.date} 고점 둔화 주의)` : "현재 구간 없음")
+        : "숨김 처리됨";
+
       const box = $("waveAnalysisBox");
       box.className = `wave-analysis-box ${info.boxClass || ""}`.trim();
       box.innerHTML = `
@@ -2212,10 +2463,13 @@
           <span class="badge ${info.badgeCls}">${info.badgeText}</span>
         </div>
         <div>${info.rationale}</div>
-        ${info.timingText ? `<div style="margin-top:6px;">⏱️ <strong>파동 기간:</strong> ${info.timingText}</div>` : ""}
+        <div style="margin-top:6px;">
+          🔺 <strong>상승 다이버전스:</strong> ${bullTxt} &nbsp;|&nbsp;
+          🔻 <strong>하락 다이버전스:</strong> ${bearTxt}
+        </div>
+        ${info.timingText ? `<div style="margin-top:5px;">⏱️ <strong>파동 기간:</strong> ${info.timingText}</div>` : ""}
         ${info.validationText ? `<div style="margin-top:5px;">🧪 <strong>규칙·과도 여부:</strong> ${info.validationText}</div>` : ""}
-        ${info.alternativeText ? `<div style="margin-top:5px;">🔀 <strong>대안 카운트:</strong> ${info.alternativeText}</div>` : ""}
-        <div style="margin-top:6px; font-weight:800;">📌 핵심 가격 기준: ${info.keyLevelText}</div>
+        <div style="margin-top:5px; font-weight:800;">📌 핵심 가격 기준: ${info.keyLevelText}</div>
       `;
     }
 
@@ -2330,6 +2584,44 @@
       const s = Math.max(0, Math.min(state.viewStart, n - 2));
       const e = Math.max(s + 2, Math.min(state.viewEnd ?? n, n));
       return state.series.slice(s, e);
+    }
+
+    function drawDivergenceOverlay(ctx, slice, xAt, yAt, divs) {
+      ctx.save();
+      if (state.showBullDiv && divs.bull.length) {
+        divs.bull.forEach(d => {
+          const x1 = xAt(d.from.idx), y1 = yAt(d.from.price);
+          const x2 = xAt(d.to.idx), y2 = yAt(d.to.price);
+          ctx.strokeStyle = "#059669";
+          ctx.lineWidth = 2.4;
+          ctx.setLineDash([4, 3]);
+          ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+          ctx.setLineDash([]);
+
+          ctx.fillStyle = "#059669";
+          ctx.font = "bold 10.5px sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText("▲ 상승다이버전스", x2, Math.min(ctx.canvas.clientHeight - 36, y2 + 18));
+        });
+      }
+
+      if (state.showBearDiv && divs.bear.length) {
+        divs.bear.forEach(d => {
+          const x1 = xAt(d.from.idx), y1 = yAt(d.from.price);
+          const x2 = xAt(d.to.idx), y2 = yAt(d.to.price);
+          ctx.strokeStyle = "#e11d48";
+          ctx.lineWidth = 2.4;
+          ctx.setLineDash([4, 3]);
+          ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+          ctx.setLineDash([]);
+
+          ctx.fillStyle = "#be123c";
+          ctx.font = "bold 10.5px sans-serif";
+          ctx.textAlign = "center";
+          ctx.fillText("▼ 하락다이버전스", x2, Math.max(32, y2 - 14));
+        });
+      }
+      ctx.restore();
     }
 
     function drawRegimeOverlayOnCanvas(ctx, slice, xAt, yAt, info) {
@@ -2643,8 +2935,10 @@
       });
 
       const waveInfo = evaluateFibonacciElliott(slice, state.waveMode);
-      renderWaveAnalysisBox(waveInfo);
+      const divs = detectDivergences(slice);
+      renderWaveAnalysisBox(waveInfo, divs);
       drawRegimeOverlayOnCanvas(ctx, slice, xAt, yAt, waveInfo);
+      drawDivergenceOverlay(ctx, slice, xAt, yAt, divs);
 
       const lastX = xAt(slice.length - 1);
       const lastY = yAt(lastClose);
@@ -2707,7 +3001,6 @@
     function renderStockIssue() {
       if (!state.series.length) return;
       const last = state.series[state.series.length - 1];
-      const hi = Math.max(...state.series.map(x => x.high));
       const lo = Math.min(...state.series.map(x => x.low));
       const buyPrice = Math.max(lo * 1.005, last.close * 0.97);
       const stopPrice = lo * 0.985;
@@ -2812,7 +3105,7 @@
         return `
           <div class="ind10-item ${idx === state.selectedInd ? "selected" : ""}" onclick="selectInd(${idx})">
             <div class="ind10-top"><span>${it.name}</span><span class="badge ${badgeCls}">${it.view}</span></div>
-            <div class="${metricCls}">📌 ${underlinePctText(it.metric)}</div>
+            <div class="${metricCls}">📌 ${underlinePctOnly(it.metric)}</div>
             <div class="ind10-meaning"><strong>지금 지표의 의미:</strong> ${it.meaning}</div>
             <div class="ind10-guide-txt"><strong>지표 해석법:</strong> ${it.howToRead}</div>
           </div>
@@ -3075,6 +3368,20 @@
       renderHorizonFlow();
       renderPeriodRecommendations();
 
+      $("scheduleTabGroup").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+        $("scheduleTabGroup").querySelectorAll("button").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        state.scheduleTab = b.dataset.stab;
+        renderMarketSection();
+      }));
+
+      $("twoSentTabGroup").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+        $("twoSentTabGroup").querySelectorAll("button").forEach(x => x.classList.remove("active"));
+        b.classList.add("active");
+        state.twoSentTab = b.dataset.tsent;
+        renderMarketSection();
+      }));
+
       $("glossarySearchInput").addEventListener("input", e => {
         state.glossaryQuery = e.target.value;
         renderGlossaryMargin();
@@ -3167,9 +3474,19 @@
         state.tf = b.dataset.tf; syncTfButtons(); applyTimeframeToChart();
       }));
 
-      $("maTogglePanel").querySelectorAll("input[type='checkbox']").forEach(cb => cb.addEventListener("change", () => {
+      $("maTogglePanel").querySelectorAll("input[type='checkbox'][data-ma]").forEach(cb => cb.addEventListener("change", () => {
         state.maChecked[Number(cb.dataset.ma)] = cb.checked; drawMainChart();
       }));
+
+      $("chkBullDiv").addEventListener("change", e => {
+        state.showBullDiv = e.target.checked;
+        drawMainChart();
+      });
+
+      $("chkBearDiv").addEventListener("change", e => {
+        state.showBearDiv = e.target.checked;
+        drawMainChart();
+      });
 
       $("chartFeatureToggles").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
         const f = b.dataset.feat; state.feats[f] = !state.feats[f]; b.classList.toggle("on", state.feats[f]); drawMainChart();
