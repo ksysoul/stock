@@ -1003,6 +1003,68 @@
       .stock-link-btn { flex: 1 1 45%; justify-content: center; }
     }
 
+
+    /* ===== 종목 링크: 종목명 아래 한 줄로 컴팩트하게 ===== */
+    .stock-links-box { margin: 2px 0 10px; padding: 0; background: transparent; border: none; }
+    .stock-links-row { margin-top: 0; gap: 6px; align-items: center; }
+    .stock-links-hint { font-size: 0.72rem; color: #64748b; margin-top: 4px; }
+    .stock-links-label { font-weight: 900; font-size: 0.8rem; color: #0c4a6e; margin-right: 2px; }
+    .stock-links-box .stock-link-btn { padding: 6px 11px; font-size: 0.78rem; border-radius: 999px; }
+    @media (max-width: 640px) { .stock-links-box .stock-link-btn { flex: 1 1 auto; padding: 7px 10px; } }
+
+    /* ===== 주봉·월봉 간단 분석 ===== */
+    .htf-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    @media (max-width: 820px) { .htf-grid { grid-template-columns: 1fr; } }
+    .htf-card { background: #fff; border: 1.5px solid #c4b5fd; border-radius: 13px; padding: 12px 14px; font-size: 0.84rem; }
+    .htf-card ul { margin: 6px 0 0 16px; padding: 0; }
+    .htf-card li { margin-bottom: 3px; }
+    .htf-verdict { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: #f5f3ff; border: 1px solid #ddd6fe; font-weight: 800; }
+    .htf-combined { margin-top: 10px; padding: 10px 12px; border-radius: 12px; background: #eff6ff; border: 1.5px solid #93c5fd; font-size: 0.86rem; font-weight: 800; }
+
+    /* ===== 다이아고날 해석 박스 ===== */
+    .diag-box { margin-top: 8px; padding: 10px 12px; border-radius: 11px; background: #f0f9ff; border: 1.5px solid #38bdf8; font-size: 0.84rem; }
+    .diag-box .dg-row { margin-top: 4px; }
+
+      /* ===== 🎓 얼리엇 전문 분석 오버레이 ===== */
+    .ew-overlay { position: fixed; inset: 0; z-index: 9000; background: #eef2f7; overflow-y: auto; display: none; -webkit-overflow-scrolling: touch; }
+    .ew-overlay.open { display: block; }
+    .ew-top { position: sticky; top: 0; z-index: 5; background: #0f172a; color: #fff; display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; padding: 8px 14px; }
+    .ew-top strong { font-size: 1.02rem; }
+    .ew-top .ew-sub { font-size: .74rem; color: #cbd5e1; }
+    .ew-tabs, .ew-tfs { display: inline-flex; gap: 4px; }
+    .ew-tabs button, .ew-tfs button, .ew-top .ew-x { border: 1px solid #475569; background: #1e293b; color: #e2e8f0; border-radius: 8px; padding: 6px 12px; font-size: .84rem; font-weight: 800; cursor: pointer; }
+    .ew-tabs button.active { background: #7c3aed; border-color: #a78bfa; color: #fff; }
+    .ew-tfs button.active { background: #2563eb; border-color: #93c5fd; color: #fff; }
+    .ew-top .ew-x { margin-left: auto; background: #be123c; border-color: #fda4af; }
+    .ew-top input { padding: 6px 9px; border-radius: 8px; border: 1px solid #475569; background: #1e293b; color: #fff; width: 120px; font-size: .84rem; }
+    .ew-body { max-width: 1500px; margin: 0 auto; padding: 10px 12px 40px; }
+    .ew-toolbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 8px; }
+    .ew-chip { border: 1px solid #cbd5e1; background: #fff; border-radius: 999px; padding: 5px 11px; font-size: .78rem; font-weight: 800; color: #475569; cursor: pointer; }
+    .ew-chip.on { background: #ede9fe; border-color: #7c3aed; color: #5b21b6; }
+    .ew-tool { border: 1px solid #94a3b8; background: #fff; border-radius: 8px; padding: 5px 10px; font-size: .78rem; font-weight: 800; cursor: pointer; }
+    .ew-tool.on { background: #fef3c7; border-color: #f59e0b; }
+    .ew-chartwrap { position: relative; width: 100%; height: 72vh; min-height: 480px; background: #fff; border: 1px solid #cbd5e1; border-radius: 14px; box-shadow: 0 4px 14px rgba(15,23,42,.08); overflow: hidden; }
+    .ew-chartwrap canvas { width: 100%; height: 100%; display: block; touch-action: pan-y pinch-zoom; cursor: crosshair; }
+    .ew-hover { position: absolute; left: 10px; top: 8px; font-size: .74rem; background: rgba(255,255,255,.92); border: 1px solid #cbd5e1; border-radius: 8px; padding: 4px 8px; pointer-events: none; color: #0f172a; font-weight: 700; }
+    .ew-msg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 20px; color: #475569; font-weight: 800; background: rgba(255,255,255,.9); }
+    .ew-panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 12px; margin-top: 12px; }
+    .ew-card { background: #fff; border: 1px solid #cbd5e1; border-radius: 14px; padding: 12px 14px; box-shadow: 0 2px 8px rgba(15,23,42,.05); font-size: .84rem; line-height: 1.55; }
+    .ew-card h3 { margin: 0 0 8px; font-size: .95rem; color: #3b0764; }
+    .ew-card.wide { grid-column: 1 / -1; }
+    .ew-scn { display: flex; flex-wrap: wrap; gap: 8px; }
+    .ew-scn-card { flex: 1 1 230px; border: 2px solid #e2e8f0; border-radius: 12px; padding: 9px 11px; cursor: pointer; background: #f8fafc; }
+    .ew-scn-card.sel { border-color: #7c3aed; background: #f5f3ff; }
+    .ew-bar { height: 7px; border-radius: 6px; background: #e2e8f0; overflow: hidden; margin: 5px 0; }
+    .ew-bar > i { display: block; height: 100%; background: linear-gradient(90deg, #a78bfa, #7c3aed); }
+    .ew-tbl { width: 100%; border-collapse: collapse; font-size: .8rem; }
+    .ew-tbl th, .ew-tbl td { border-bottom: 1px solid #e2e8f0; padding: 5px 6px; text-align: left; vertical-align: top; }
+    .ew-tbl th { background: #f8fafc; color: #475569; font-size: .74rem; }
+    .ew-ok { color: #047857; font-weight: 900; } .ew-no { color: #be123c; font-weight: 900; }
+    .ew-up { color: #e11d48; font-weight: 800; } .ew-dn { color: #2563eb; font-weight: 800; }
+    .ew-note { font-size: .74rem; color: #64748b; line-height: 1.5; }
+    .ew-pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: .72rem; font-weight: 900; background: #ede9fe; color: #5b21b6; margin-right: 4px; }
+    .ew-pill.g { background: #dcfce7; color: #166534; } .ew-pill.r { background: #ffe4e6; color: #9f1239; } .ew-pill.y { background: #fef3c7; color: #92400e; }
+    @media (max-width: 640px) { .ew-chartwrap { height: 62vh; min-height: 400px; } .ew-top input { width: 90px; } }
   </style>
 </head>
 <body>
@@ -1055,6 +1117,7 @@
         <a class="toc-link" data-sec="sec-sector" href="#sec-sector"><span>2. 🔄 전섹터 순환매 & 4종목</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-rec" href="#sec-rec"><span>3. ⭐ 오늘/주간/월간추천 & 조건</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-chart" href="#sec-chart"><span>4. 📊 일/주/월봉 · 파동 & 다이버전스</span><span>→</span></a>
+        <a class="toc-link" data-sec="sec-htf" href="#sec-htf"><span>4-1. 🗓️ 주봉·월봉 간단 분석</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-ind10" href="#sec-ind10"><span>4-2. 📐 10개 지표 종합의견·수치</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-supply" href="#sec-supply"><span>5. 🚨 수급·변동 주의단서</span><span>→</span></a>
         <a class="toc-link" data-sec="sec-rescue" href="#sec-rescue"><span>6. 🛟 물린주식탈출 & 예상시간</span><span>→</span></a>
@@ -1227,20 +1290,16 @@
           </div>
         </div>
 
+        <div class="stock-links-box" id="stockLinksBox"></div>
+
         <div class="forecast-strip" id="forecastPriceStrip"></div>
 
         <div class="wave-control-panel">
           <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
-            <span>🌊 피보나치 엘리어트 파동·국면 분석:</span>
+            <span>🌊 피보나치 엘리어트 파동·국면 자동 분석:</span>
             <button type="button" id="waveAnalyzeBtn" class="primary">🌊 엘리어트 파동·국면 분석 보기</button>
-            <div class="seg" id="waveModeGroup">
-              <button data-wmode="AUTO" class="active">자동 파동·국면</button>
-              <button data-wmode="IMPULSE_15">1~5파·피보나치</button>
-              <button data-wmode="ABC_CORR">A-B-C 조정·재상승</button>
-              <button data-wmode="W2_B">대파동2파·소파동b파</button>
-              <button data-wmode="W3_2">대파동3파·소파동2파</button>
-              <button data-wmode="W1_START">상승1파 초입</button>
-            </div>
+            <button type="button" class="primary" style="background:#7c3aed; border-color:#7c3aed;" onclick="ewOpen('wave')">🎓 얼리엇 전문 분석</button>
+            <button type="button" class="primary" style="background:#0e7490; border-color:#0e7490;" onclick="ewOpen('fib')">📐 피보나치 보기</button>
           </div>
           <span class="badge purple" id="waveRegimeBadge">파동 판별 중</span>
         </div>
@@ -1305,7 +1364,16 @@
         </div>
 
         <div class="issue-box" id="stockIssueBox"></div>
-        <div class="stock-links-box" id="stockLinksBox"></div>
+      </section>
+
+      <!-- 4-1. 주봉·월봉 간단 분석 -->
+      <section class="card tone-ind" id="sec-htf">
+        <div class="card-head">
+          <h2 class="card-title">🗓️ 4-1. 주봉 · 월봉 한눈에 분석 <span class="badge purple" id="htfBadge">분석 대기</span></h2>
+          <span style="font-size:0.78rem; color:var(--muted); font-weight:800;">큰 흐름을 먼저 보고 일봉 타이밍을 잡으세요</span>
+        </div>
+        <div class="htf-grid" id="htfGrid"></div>
+        <div class="htf-combined" id="htfCombined"></div>
       </section>
 
       <!-- 4-2. 전문가 10개 보조지표 -->
@@ -1384,6 +1452,34 @@
   </div>
 
   <div class="tooltip" id="tooltip"></div>
+
+  <!-- 🎓 얼리엇 전문 분석 / 피보나치 보기 (큰 차트) -->
+  <div class="ew-overlay" id="ewOverlay">
+    <div class="ew-top">
+      <strong id="ewTitle">🎓 얼리엇 전문 분석</strong><span class="ew-sub" id="ewSrc"></span>
+      <div class="ew-tabs" id="ewTabs">
+        <button type="button" data-ewtab="wave" class="active">🌊 얼리엇 전문 분석</button>
+        <button type="button" data-ewtab="fib">📐 피보나치 보기</button>
+      </div>
+      <div class="ew-tfs" id="ewTfs">
+        <button type="button" data-tf="D" class="active">일봉</button>
+        <button type="button" data-tf="W">주봉</button>
+        <button type="button" data-tf="M">월봉</button>
+      </div>
+      <input id="ewSym" type="text" placeholder="종목 검색" />
+      <button type="button" class="ew-x" id="ewSymBtn" style="margin-left:0; background:#1d4ed8; border-color:#93c5fd;">조회</button>
+      <button type="button" class="ew-x" id="ewClose">✕ 닫기</button>
+    </div>
+    <div class="ew-body">
+      <div class="ew-toolbar" id="ewToolbar"></div>
+      <div class="ew-chartwrap" id="ewChartWrap">
+        <canvas id="ewCanvas"></canvas>
+        <div class="ew-hover" id="ewHover"></div>
+        <div class="ew-msg" id="ewMsg" style="display:none;"></div>
+      </div>
+      <div class="ew-panels" id="ewPanels"></div>
+    </div>
+  </div>
 
   <script>
     const WORKER_ORIGIN = "https://stock.ksy6pp.workers.dev";
@@ -2706,6 +2802,7 @@
           headline, rationale,
           keyLevelText: `1파 시작 ${fmtPrice(c.start.price)} · 2파 끝 ${fmtPrice(c.points[2].price)} · 3파 끝 ${fmtPrice(c.points[3].price)} · 5파 끝 ${fmtPrice(c.end.price)}`,
           zone: { startIdx: c.points[4].idx, endIdx: lastIdx, low: Math.min(c.points[4].price,lastClose)*0.99, high: Math.max(c.points[5].price,lastClose)*1.01, label: c.diagonal ? "다이아고날 후보" : "5파 검토 구간" },
+          diag: c.diagonal ? { up: c.up, overlap: /4파 중첩/.test(c.type), p3: c.points[3].price, p4: c.points[4].price, p5: c.end.price, p1: c.points[1].price } : null,
           pathPts: makePath(c.points), timingText: timeSummary,
           validationText: `핵심 규칙: ${warnings}.${softText} 5파 길이 ${fifthRatio.toFixed(2)}배 · 5파 기간 ${c.dur[4]}봉/${c.calDur[4]}일.`,
           alternativeText: c.diagonal ? "다이아고날은 1·3·5파 및 2·4파의 내부 3파 구조와 추세선 수렴 여부까지 확인해야 확정할 수 있습니다." : "대안 해석: 마지막 스윙이 확정되지 않았다면 파동 번호가 바뀔 수 있습니다."
@@ -2723,6 +2820,36 @@
         zone: null, pathPts, timingText: "파동 구조 확정 전 기간 비율 산출 보류", validationText: `피벗 ${pivots.length}개 · 최소 스윙 필터 <span class='pct-u'>${(minSwingPct*100).toFixed(1)}%</span>`,
         alternativeText: "대안 해석: 지그재그·플랫·삼각수렴 등 조정파동일 수 있으며, 더 큰 시간 단위의 차트 확인이 필요합니다."
       };
+    }
+
+    function diagonalInterpretHtml(info) {
+      const d = info && info.diag;
+      if (!d) return "";
+      const shape = d.overlap
+        ? "4파가 1파 가격대를 침범했습니다. 일반 5파(충격파)에서는 규칙 위반이라, 이런 경우 다이아고날(쐐기형)로 해석하는 쪽이 설득력이 있습니다."
+        : "고점과 저점이 점점 좁아지는(수렴) 쐐기 모양입니다.";
+      if (d.up) {
+        return `
+          <div class="diag-box">
+            <div style="font-weight:900;">🔷 다이아고날 해석 (상승 쐐기 · 힘이 빠지는 막판 상승 후보)</div>
+            <div class="dg-row">• <strong>모양:</strong> ${shape}</div>
+            <div class="dg-row">• <strong>의미:</strong> 올라가긴 하지만 한 칸씩 힘이 약해지는 상승입니다. 추세의 막바지(엔딩)라면 쐐기 끝에서 급하게 되돌리는 경우가 많습니다.</div>
+            <div class="dg-row">• <strong>흐름 시나리오:</strong> 5파 고점 <strong>${fmtPrice(d.p5)}</strong> 부근에서 거래량이 줄고 하락 다이버전스가 겹치면, 4파 저점 <strong>${fmtPrice(d.p4)}</strong> 방향까지 되돌림이 나올 수 있습니다.</div>
+            <div class="dg-row">• <strong>해석이 약해지는 경우:</strong> ${fmtPrice(d.p5)} 위로 거래량을 동반해 안착하면 쐐기 해석은 약해집니다.</div>
+            <div class="dg-row">• <strong>대응 참고:</strong> 새로 추격 매수하기보다 분할 이익 실현·비중 관리가 유리하고, ${fmtPrice(d.p4)} 이탈 시 하락 전환 신호로 봅니다.</div>
+            <div style="font-size:0.74rem; color:#475569; margin-top:5px;">※ 후보 단계입니다. 각 파동 안의 세부 구조와 추세선 수렴까지 확인해야 확정할 수 있습니다.</div>
+          </div>`;
+      }
+      return `
+        <div class="diag-box">
+          <div style="font-weight:900;">🔷 다이아고날 해석 (하락 쐐기 · 힘이 빠지는 막판 하락 후보)</div>
+          <div class="dg-row">• <strong>모양:</strong> ${shape}</div>
+          <div class="dg-row">• <strong>의미:</strong> 내려가긴 하지만 낙폭이 점점 줄어드는 하락입니다. 하락 막바지라면 바닥 근처에서 강한 반등이 나올 수 있습니다.</div>
+          <div class="dg-row">• <strong>흐름 시나리오:</strong> 5파 저점 <strong>${fmtPrice(d.p5)}</strong> 부근에서 거래량이 줄고 상승 다이버전스가 겹치면, 4파 고점 <strong>${fmtPrice(d.p4)}</strong> 방향까지 반등이 나올 수 있습니다.</div>
+          <div class="dg-row">• <strong>해석이 약해지는 경우:</strong> ${fmtPrice(d.p5)} 아래로 거래량을 동반해 추가 이탈하면 쐐기 해석은 약해집니다.</div>
+          <div class="dg-row">• <strong>대응 참고:</strong> 바닥을 단정해 한 번에 매수하기보다, 반등 확인 후 분할로 접근하고 저점 이탈 시 손절 기준을 지키세요.</div>
+          <div style="font-size:0.74rem; color:#475569; margin-top:5px;">※ 후보 단계입니다. 각 파동 안의 세부 구조와 추세선 수렴까지 확인해야 확정할 수 있습니다.</div>
+        </div>`;
     }
 
     function renderWaveAnalysisBox(info, divs) {
@@ -2750,6 +2877,7 @@
         ${info.timingText ? `<div style="margin-top:5px;">⏱️ <strong>파동 기간:</strong> ${info.timingText}</div>` : ""}
         ${info.validationText ? `<div style="margin-top:5px;">🧪 <strong>규칙·과도 여부:</strong> ${info.validationText}</div>` : ""}
         <div style="margin-top:5px; font-weight:800;">📌 핵심 가격 기준: ${info.keyLevelText}</div>
+        ${diagonalInterpretHtml(info)}
       `;
     }
 
@@ -3289,6 +3417,119 @@
       });
     }
 
+    function htfRsi(ser, period) {
+      const n = ser.length;
+      const p = Math.max(3, Math.min(period, n - 1));
+      let g = 0, l = 0;
+      for (let k = n - p; k < n; k++) {
+        const diff = ser[k].close - ser[k - 1].close;
+        if (diff >= 0) g += diff; else l -= diff;
+      }
+      return 100 - 100 / (1 + (l === 0 ? 100 : g / l));
+    }
+
+    function htfAnalyze(tf) {
+      const label = tf === "W" ? "주봉" : "월봉";
+      const agg = aggregateCandles(state.dailySeries, tf);
+      if (!agg || agg.length < 6) return { tf, label, ok: false };
+      const ser = enrichIndicators(agg);
+      const n = ser.length, last = ser[n - 1];
+      const mp = tf === "W" ? [5, 10, 20] : [3, 6];
+      const ma = mp.map(p => calcMA(ser, n - 1, p));
+      const pctOf = (a, b) => (b ? ((a - b) / b) * 100 : 0);
+      const lastPct = pctOf(last.close, ser[n - 2].close);
+      const pct3 = pctOf(last.close, ser[Math.max(0, n - 4)].close);
+      const upBars = ser.slice(-3).filter(d => d.close >= d.open).length;
+      const lo = Math.min(...ser.map(d => d.low)), hi = Math.max(...ser.map(d => d.high));
+      const pos = hi > lo ? ((last.close - lo) / (hi - lo)) * 100 : 50;
+      const rsi = htfRsi(ser, tf === "W" ? 14 : 6);
+      const prevVols = ser.slice(Math.max(0, n - 5), n - 1).map(d => d.volume || 0);
+      const avgV = prevVols.length ? prevVols.reduce((a, b) => a + b, 0) / prevVols.length : 0;
+      const volRatio = avgV ? (last.volume || 0) / avgV : 1;
+      const wave = evaluateFibonacciElliott(ser, "AUTO");
+      const divs = detectDivergences(ser);
+      const recent = ser.slice(-8);
+      const sup = Math.min(...recent.map(d => d.low)), res = Math.max(...recent.map(d => d.high));
+
+      let trend, tScore;
+      const [m1, m2, m3] = ma;
+      if (tf === "W") {
+        if (m1 && m2 && m3 && last.close > m1 && m1 > m2 && m2 > m3) { trend = "정배열 상승 추세 (5·10·20주선 위)"; tScore = 2; }
+        else if (m1 && m2 && m3 && last.close < m1 && m1 < m2 && m2 < m3) { trend = "역배열 하락 추세 (이동평균 아래)"; tScore = -2; }
+        else if (m2 && last.close > m2) { trend = "10주선 위 · 단기 회복/박스 상단"; tScore = 1; }
+        else { trend = "10주선 아래 · 조정/박스 하단"; tScore = -1; }
+      } else {
+        if (m1 && m2 && last.close > m1 && m1 > m2) { trend = "정배열 (3·6개월선 위)"; tScore = 2; }
+        else if (m1 && m2 && last.close < m1 && m1 < m2) { trend = "역배열 (3·6개월선 아래)"; tScore = -2; }
+        else if (m1 && last.close > m1) { trend = "3개월선 위 · 회복 시도"; tScore = 1; }
+        else { trend = "3개월선 아래 · 조정"; tScore = -1; }
+      }
+      let score = tScore + (pct3 > 0 ? 1 : -1);
+      if (rsi >= 70) score -= 0.5; else if (rsi <= 30) score += 0.5;
+      if (divs.bear.length) score -= 0.5;
+      if (divs.bull.length) score += 0.5;
+      if (wave.code === "DIAGONAL") score += (wave.diag && wave.diag.up ? -0.5 : 0.5);
+
+      let verdict, vCls, advice;
+      if (score >= 2) { verdict = "상승 우위"; vCls = "mint"; advice = "큰 흐름이 위쪽입니다. 일봉 눌림목 지지 확인 시 분할 접근을 검토할 수 있습니다."; }
+      else if (score >= 0.5) { verdict = "완만한 상승·눌림 관찰"; vCls = "mint"; advice = "방향은 위지만 힘이 강하진 않습니다. 지지선 위에서 거래량이 붙는지 확인하세요."; }
+      else if (score > -1) { verdict = "방향 탐색(횡보)"; vCls = "neutral"; advice = "뚜렷한 방향이 없습니다. 박스 상·하단 돌파 여부를 확인하고 무리한 비중은 피하세요."; }
+      else if (score > -2) { verdict = "조정 우위"; vCls = "amber"; advice = "되돌림 구간입니다. 지지선 이탈 여부를 먼저 확인하고 반등은 분할로만 접근하세요."; }
+      else { verdict = "하락 압력"; vCls = "pink"; advice = "큰 흐름이 아래입니다. 신규 진입은 보수적으로, 기존 보유분은 손절 기준을 점검하세요."; }
+
+      if (rsi >= 70 || pos >= 90) advice += " 다만 과열·고점 부근이라 추격 매수는 조심하세요.";
+      return { tf, label, ok: true, n, last, trend, lastPct, pct3, upBars, pos, rsi, volRatio, wave, divs, sup, res, verdict, vCls, advice, score };
+    }
+
+    function renderHtfAnalysis() {
+      const grid = $("htfGrid");
+      if (!grid || !state.dailySeries || state.dailySeries.length < 30) return;
+      const sgn = v => (v >= 0 ? "+" : "") + v.toFixed(1) + "%";
+      const col = v => (v >= 0 ? "#e11d48" : "#2563eb");
+      const rows = ["W", "M"].map(tf => {
+        const a = htfAnalyze(tf);
+        if (!a.ok) return { a, html: `<div class="htf-card"><strong>${a.label}</strong><div style="margin-top:6px;">분석에 필요한 데이터가 부족합니다.</div></div>` };
+        const rsiTxt = a.rsi >= 70 ? "과열권" : a.rsi <= 30 ? "과매도권" : "중립";
+        const waveTxt = a.wave.code === "DIAGONAL"
+          ? `다이아고날 후보 (${a.wave.diag && a.wave.diag.up ? "상승 막판 힘 빠짐 주의" : "하락 막판 반등 후보"})`
+          : (a.wave.code === "WAVE_WAIT" ? "파동 구조 미확정" : "1~5파 구조 후보");
+        const dvTxt = [a.divs.bull.length ? "🔺상승 다이버전스 감지" : "", a.divs.bear.length ? "🔻하락 다이버전스 감지" : ""].filter(Boolean).join(" · ") || "없음";
+        const volNote = a.tf === "W" ? "이번 주 봉은 진행 중이면 거래량이 덜 쌓여 있을 수 있어요" : "이번 달 봉은 진행 중이면 거래량이 덜 쌓여 있을 수 있어요";
+        const html = `
+          <div class="htf-card">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+              <strong style="font-size:0.98rem;">${a.label} 분석</strong>
+              <span class="badge ${a.vCls}">${a.verdict}</span>
+            </div>
+            <ul>
+              <li><strong>추세:</strong> ${a.trend}</li>
+              <li><strong>최근 3봉:</strong> <span style="color:${col(a.pct3)}; font-weight:800;"><span class="pct-u">${sgn(a.pct3)}</span></span> (양봉 ${a.upBars}/3) · 이번 봉 <span style="color:${col(a.lastPct)}; font-weight:800;"><span class="pct-u">${sgn(a.lastPct)}</span></span></li>
+              <li><strong>구간 위치:</strong> 저점 0 ~ 고점 100 중 <span class="pct-u">${a.pos.toFixed(0)}%</span> 지점</li>
+              <li><strong>RSI:</strong> ${a.rsi.toFixed(0)} (${rsiTxt})</li>
+              <li><strong>거래량:</strong> 직전 평균의 ${a.volRatio.toFixed(1)}배 <span style="color:#64748b; font-size:0.76rem;">(${volNote})</span></li>
+              <li><strong>파동:</strong> ${waveTxt}</li>
+              <li><strong>다이버전스:</strong> ${dvTxt}</li>
+              <li><strong>최근 8봉 지지·저항:</strong> ${fmtPrice(a.sup)} / ${fmtPrice(a.res)}</li>
+            </ul>
+            <div class="htf-verdict">💡 ${a.advice}</div>
+            ${a.tf === "M" ? `<div style="font-size:0.74rem; color:#64748b; margin-top:5px;">※ 월봉은 약 1년치 데이터(약 12개 봉)라 참고용으로 봐주세요.</div>` : ""}
+          </div>`;
+        return { a, html };
+      });
+      grid.innerHTML = rows.map(r => r.html).join("");
+      const [w, m] = rows.map(r => r.a);
+      let combined;
+      if (!w.ok || !m.ok) combined = "주봉·월봉 데이터가 충분하지 않아 종합 판단을 보류합니다.";
+      else if (w.score >= 0.5 && m.score >= 0.5) combined = "✅ 주봉·월봉 모두 위쪽입니다. 일봉에서 눌림목 지지가 확인되면 접근을 검토할 수 있는 환경입니다.";
+      else if (w.score <= -1 && m.score <= -1) combined = "⚠️ 주봉·월봉 모두 약세입니다. 일봉 반등은 짧을 수 있어 비중을 작게 가져가세요.";
+      else if (w.score >= 0.5 && m.score < 0.5) combined = "🔎 주봉은 회복 중이지만 월봉은 아직 확인이 필요합니다. 단기 반등 위주로 보고 월봉 이동평균 회복 여부를 지켜보세요.";
+      else if (w.score < 0.5 && m.score >= 0.5) combined = "🔎 월봉 큰 흐름은 위지만 주봉이 조정 중입니다. 주봉 지지 구간에서 멈추는지 확인한 뒤 분할 접근하세요.";
+      else combined = "🔎 주봉·월봉 방향이 뚜렷하지 않습니다. 박스 돌파 방향을 확인하고 무리한 매매는 피하세요.";
+      $("htfCombined").textContent = combined;
+      const bd = $("htfBadge");
+      if (w.ok && m.ok) { bd.textContent = `주봉 ${w.verdict} · 월봉 ${m.verdict}`; }
+    }
+
     function renderStockIssue() {
       if (!state.series.length) return;
       const last = state.series[state.series.length - 1];
@@ -3534,9 +3775,7 @@
       $("candleTfGroup").querySelectorAll("button").forEach(btn => btn.classList.toggle("active", btn.dataset.tf === state.tf));
     }
 
-    function syncWaveModeButtons() {
-      $("waveModeGroup").querySelectorAll("button").forEach(btn => btn.classList.toggle("active", btn.dataset.wmode === state.waveMode));
-    }
+    function syncWaveModeButtons() { /* 자동 분석만 사용 */ }
 
     function updateSrModeButtons() {
       $("addSupportModeBtn").classList.toggle("sr-btn-active", state.srDrawMode === "SUPPORT");
@@ -3595,35 +3834,41 @@
       return p ? p.code : null;
     }
 
+    function copyStockName(name) {
+      try { navigator.clipboard && navigator.clipboard.writeText(name).catch(() => {}); } catch (e) { /* 복사 실패해도 링크는 열립니다 */ }
+    }
+
     function renderStockLinks() {
       const box = $("stockLinksBox");
       if (!box) return;
-      const name = escapeHtml(state.stockName || state.symbol);
+      const rawName = String(state.stockName || state.symbol || "");
+      const name = escapeHtml(rawName);
       const code = resolveKrCode();
-      const q = encodeURIComponent(state.stockName || state.symbol);
-      let btns;
+      const q = encodeURIComponent(rawName);
+      const A = (cls, href, text, extra = "") => `<a class="stock-link-btn ${cls}" href="${href}" target="_blank" rel="noopener noreferrer" ${extra}>${text}</a>`;
+      let btns, hint = "";
       if (code) {
-        const base = "https://finance.naver.com/item";
-        btns = `
-          <a class="stock-link-btn news" href="${base}/news.naver?code=${code}" target="_blank" rel="noopener noreferrer">📰 종목 뉴스 ↗</a>
-          <a class="stock-link-btn disc" href="${base}/news_notice.naver?code=${code}" target="_blank" rel="noopener noreferrer">📑 공시 ↗</a>
-          <a class="stock-link-btn talk" href="${base}/board.naver?code=${code}" target="_blank" rel="noopener noreferrer">💬 네이버 토론방 ↗</a>
-          <a class="stock-link-btn" href="${base}/main.naver?code=${code}" target="_blank" rel="noopener noreferrer">📈 네이버 종합 ↗</a>`;
+        // 네이버 증권 모바일 주소(m.stock.naver.com)는 종목 코드로 해당 종목 페이지를 바로 엽니다.
+        // (예전 finance.naver.com 주소는 종목 메인으로 되돌려져 탭이 풀립니다)
+        const m = `https://m.stock.naver.com/domestic/stock/${code}`;
+        btns =
+          A("talk", `${m}/discussion`, "💬 종목 토론 ↗") +
+          A("news", `https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&query=${q}`, "📰 종목 뉴스(최신순) ↗") +
+          A("disc", `https://dart.fss.or.kr/dsab007/main.do?option=corp&textCrpNm=${q}`, "📑 공시(DART) ↗", `onclick="copyStockName('${rawName.replace(/'/g, "")}')"`) +
+          A("", `${m}/total`, "📈 종합 ↗");
+        hint = `<div class="stock-links-hint">📑 공시는 누르면 종목명이 복사됩니다. DART 검색창에 비어 있으면 붙여넣기 하세요.</div>`;
       } else if (/^[A-Za-z.\-]{1,6}$/.test(String(state.symbol || ""))) {
         const t = encodeURIComponent(String(state.symbol).toUpperCase());
-        btns = `
-          <a class="stock-link-btn news" href="https://finance.yahoo.com/quote/${t}/news" target="_blank" rel="noopener noreferrer">📰 Yahoo 뉴스 ↗</a>
-          <a class="stock-link-btn disc" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${t}&type=&dateb=&owner=include&count=40" target="_blank" rel="noopener noreferrer">📑 SEC 공시 ↗</a>
-          <a class="stock-link-btn talk" href="https://stocktwits.com/symbol/${t}" target="_blank" rel="noopener noreferrer">💬 Stocktwits 토론 ↗</a>`;
+        btns =
+          A("news", `https://finance.yahoo.com/quote/${t}/news`, "📰 Yahoo 뉴스 ↗") +
+          A("disc", `https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${t}&type=&dateb=&owner=include&count=40`, "📑 SEC 공시 ↗") +
+          A("talk", `https://stocktwits.com/symbol/${t}`, "💬 Stocktwits 토론 ↗");
       } else {
-        btns = `
-          <a class="stock-link-btn news" href="https://search.naver.com/search.naver?where=news&query=${q}" target="_blank" rel="noopener noreferrer">📰 뉴스 검색 ↗</a>
-          <a class="stock-link-btn talk" href="https://search.naver.com/search.naver?query=${q}%20%EC%A2%85%EB%AA%A9%ED%86%A0%EB%A1%A0" target="_blank" rel="noopener noreferrer">💬 토론 검색 ↗</a>`;
+        btns =
+          A("news", `https://search.naver.com/search.naver?where=news&sm=tab_opt&sort=1&query=${q}`, "📰 종목 뉴스 ↗") +
+          A("talk", `https://search.naver.com/search.naver?query=${q}%20%EC%A2%85%EB%AA%A9%ED%86%A0%EB%A1%A0`, "💬 토론 검색 ↗");
       }
-      box.innerHTML = `
-        <div style="font-weight:900; font-size:0.92rem;">🔎 [${name}] 뉴스 · 공시 · 토론 바로가기</div>
-        <div style="font-size:0.76rem; color:#475569; margin-top:2px;">누르면 새 탭에서 열립니다. (네이버 금융/공시는 사이트 정책상 이 화면 안에 끼워 넣을 수 없어 링크로 연결합니다)</div>
-        <div class="stock-links-row">${btns}</div>`;
+      box.innerHTML = `<div class="stock-links-row"><span class="stock-links-label">🔎 ${name}</span>${btns}</div>${hint}`;
     }
 
     window.loadStock = async (queryInput, shouldScroll = false, forceTf = null, noCache = false) => {
@@ -3668,6 +3913,7 @@
       autoPopulateRescueLevels();
       applyTimeframeToChart();
       renderStockLinks();
+      renderHtfAnalysis();
     };
 
     function bindTocHighlight() {
@@ -3770,12 +4016,6 @@
         $("waveAnalysisBox").scrollIntoView({ behavior: "smooth", block: "nearest" });
       });
 
-      $("waveModeGroup").querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
-        state.waveMode = b.dataset.wmode;
-        syncWaveModeButtons();
-        drawMainChart();
-        $("waveAnalysisBox").scrollIntoView({ behavior: "smooth", block: "nearest" });
-      }));
 
       $("zoomInBtn").addEventListener("click", () => adjustZoom(0.75));
       $("zoomOutBtn").addEventListener("click", () => adjustZoom(1.35));
@@ -3937,6 +4177,906 @@
 
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initDashboard);
     else initDashboard();
+  </script>
+  <script>
+/* =====================================================================
+   🎓 얼리엇 전문 분석 엔진
+   - 방법론: 엘리엇 규칙 검증 + 피보나치 타겟 확률 구간 + 다중 시나리오(상승/하락 카운트)
+   - 참고 자료: 토미 트레이딩 TV (엘리엇 파동 기본 개념, 다이아고날, 플랫 조정, 절단 파동 등)
+   ===================================================================== */
+const EW_CLAMP = (v, a, b) => Math.max(a, Math.min(b, v));
+const EW_CIRC = ["⓪", "①", "②", "③", "④", "⑤"];
+
+function ewAtrPct(c) {
+  let s = 0, n = 0;
+  for (let i = Math.max(0, c.length - 60); i < c.length; i++) { s += (c[i].high - c[i].low) / (c[i].close || 1); n++; }
+  return n ? s / n : 0.02;
+}
+
+/* 지그재그(스윙) 피벗 추출 : pct = 최소 반전 비율 */
+function ewZigzag(c, pct) {
+  const n = c.length, piv = [];
+  if (n < 3) return piv;
+  let dir = 0, hiI = 0, loI = 0, extI = 0;
+  for (let i = 1; i < n; i++) {
+    if (dir === 0) {
+      if (c[i].high > c[hiI].high) hiI = i;
+      if (c[i].low < c[loI].low) loI = i;
+      const dropFromHi = (c[hiI].high - c[i].low) / c[hiI].high;
+      const riseFromLo = (c[i].high - c[loI].low) / c[loI].low;
+      if (hiI < i && dropFromHi >= pct && hiI >= loI) {
+        if (hiI > loI && (c[hiI].high - c[loI].low) / c[loI].low >= pct) piv.push({ i: loI, p: c[loI].low, t: "L" });
+        piv.push({ i: hiI, p: c[hiI].high, t: "H" }); dir = -1; extI = i;
+      } else if (loI < i && riseFromLo >= pct && loI >= hiI) {
+        if (loI > hiI && (c[hiI].high - c[loI].low) / c[hiI].high >= pct) piv.push({ i: hiI, p: c[hiI].high, t: "H" });
+        piv.push({ i: loI, p: c[loI].low, t: "L" }); dir = 1; extI = i;
+      }
+    } else if (dir === 1) {
+      if (c[i].high >= c[extI].high) extI = i;
+      else if ((c[extI].high - c[i].low) / c[extI].high >= pct) { piv.push({ i: extI, p: c[extI].high, t: "H" }); dir = -1; extI = i; }
+    } else {
+      if (c[i].low <= c[extI].low) extI = i;
+      else if ((c[i].high - c[extI].low) / c[extI].low >= pct) { piv.push({ i: extI, p: c[extI].low, t: "L" }); dir = 1; extI = i; }
+    }
+  }
+  if (dir === 1 && (!piv.length || extI > piv[piv.length - 1].i)) piv.push({ i: extI, p: c[extI].high, t: "H", prov: true });
+  if (dir === -1 && (!piv.length || extI > piv[piv.length - 1].i)) piv.push({ i: extI, p: c[extI].low, t: "L", prov: true });
+  return piv;
+}
+
+/* 구간별 확률표 (토미 트레이딩 TV · 엘리엇 파동 기본 개념) */
+const EW_ZONES = {
+  w2: [[0, 0.382, 30], [0.382, 0.618, 40], [0.618, 0.999, 30]],
+  w3: [[1.0, 1.618, 25], [1.618, 2.618, 45], [2.618, 3.618, 30]],
+  w4: [[0, 0.382, 45], [0.382, 0.618, 40], [0.618, 0.786, 15]],
+  w5base: [[0, 0.618, 40], [0.618, 1.0, 30], [1.0, 1.618, 20], [1.618, 2.0, 10]],
+  w5long: [[0, 0.618, 15], [0.618, 1.0, 25], [1.0, 1.618, 35], [1.618, 2.0, 15]],
+  w5short: [[0, 0.618, 50], [0.618, 1.0, 35], [1.0, 1.618, 15]]
+};
+const ewZoneProb = (table, x) => { for (const z of table) if (x >= z[0] && x < z[1]) return z[2]; return table.length ? Math.min(...table.map(z => z[2])) * 0.6 : 5; };
+const ewZoneMax = table => Math.max(...table.map(z => z[2]));
+
+/* 충격파(1-2-3-4-5) 검증/점수. q = 방향 보정 가격(상승 기준) */
+function ewScoreImpulse(q, idx, m, c) {
+  const rules = [], notes = [];
+  const L1 = q[1] - q[0];
+  if (!(L1 > 0)) return null;
+  const L2 = m >= 2 ? q[1] - q[2] : 0, L3 = m >= 3 ? q[3] - q[2] : 0, L4 = m >= 4 ? q[3] - q[4] : 0, L5 = m >= 5 ? q[5] - q[4] : 0;
+  const flags = {};
+  let comps = [];
+  if (m >= 2) {
+    const ok = q[2] > q[0];
+    rules.push({ ok, hard: true, text: "규칙① 2파는 1파 시작점을 이탈하지 않는다", detail: `2파 되돌림 ${(L2 / L1 * 100).toFixed(1)}%` });
+    if (!ok) return null;
+    const r2 = L2 / L1;
+    comps.push({ name: "2파 되돌림 위치", v: ewZoneProb(EW_ZONES.w2, r2) / ewZoneMax(EW_ZONES.w2), txt: `${(r2 * 100).toFixed(1)}% (통상 38.2~61.8%)` });
+  }
+  if (m >= 3) {
+    const ok = q[3] > q[1];
+    rules.push({ ok, hard: true, text: "3파가 1파 고점을 넘어선다", detail: ok ? "1파 고점 돌파" : "1파 고점 미돌파" });
+    if (!ok) return null;
+    const e3 = L3 / L1;
+    comps.push({ name: "3파 확장 비율", v: ewZoneProb(EW_ZONES.w3, e3) / ewZoneMax(EW_ZONES.w3), txt: `1파의 ${e3.toFixed(2)}배 (통상 1.618~2.618)` });
+    const v1 = ewVol(c, idx[0], idx[1]), v3 = ewVol(c, idx[2], idx[3]);
+    const volOk = v3 >= v1 * 0.95;
+    comps.push({ name: "3파 거래량", v: volOk ? 1 : 0.5, txt: volOk ? "3파 거래량이 1파 이상(양호)" : "3파 거래량이 1파보다 약함" });
+  }
+  if (m >= 4) {
+    const overlap = q[4] <= q[1];
+    const r4 = L4 / L3;
+    if (overlap) {
+      const conv = m === 5 && L5 < L3 && L3 < L1 && L5 > 0;
+      if (conv) { flags.diagonal = true; rules.push({ ok: true, hard: false, text: "규칙③ 1파·4파 겹침 → 종결 다이아고날(쐐기) 후보", detail: "겹침 허용(다이아고날 한정)" }); }
+      else { rules.push({ ok: false, hard: true, text: "규칙③ 4파는 1파 고점과 겹치지 않는다", detail: "4파 저점이 1파 영역 침범" }); return null; }
+    } else rules.push({ ok: true, hard: true, text: "규칙③ 4파는 1파 고점과 겹치지 않는다", detail: `4파 되돌림 ${(r4 * 100).toFixed(1)}%` });
+    comps.push({ name: "4파 되돌림 위치", v: ewZoneProb(EW_ZONES.w4, r4) / ewZoneMax(EW_ZONES.w4), txt: `3파의 ${(r4 * 100).toFixed(1)}% (통상 38.2% 이내~61.8%)` });
+    const r2 = L2 / L1, depthDiff = Math.abs(r2 - r4);
+    comps.push({ name: "교대 법칙(2파·4파 모양)", v: depthDiff > 0.15 ? 0.85 : 0.55, txt: depthDiff > 0.15 ? "2파와 4파의 깊이가 다름(교대 양호)" : "2파·4파 깊이가 비슷함" });
+    const ch = ewChannelScore(q, idx, c);
+    if (ch) comps.push(ch);
+  }
+  if (m >= 5) {
+    const ok = !(L3 < L1 && L3 < L5);
+    rules.push({ ok, hard: true, text: "규칙② 3파는 1·3·5파 중 가장 짧지 않다", detail: `1파 ${L1.toFixed(0)} · 3파 ${L3.toFixed(0)} · 5파 ${L5.toFixed(0)}` });
+    if (!ok) return null;
+    const trunc = q[5] < q[3];
+    if (trunc) {
+      flags.truncation = true;
+      rules.push({ ok: true, hard: false, text: "절단 파동(Truncation) 후보: 5파가 3파 고점을 못 넘음", detail: "3파가 확장된 경우에 한해 허용" });
+      comps.push({ name: "5파 vs 3파 고점", v: L3 / L1 > 1.618 ? 0.55 : 0.25, txt: "절단 5파(약세 신호)" });
+    } else {
+      const long3 = L3 > L1 * 1.618;
+      const base = long3 ? L1 : (q[3] - q[0]);
+      const tbl = long3 ? EW_ZONES.w5long : EW_ZONES.w5short;
+      const x = L5 / base;
+      comps.push({ name: `5파 길이(${long3 ? "긴 3파" : "짧은 3파"} 기준)`, v: ewZoneProb(tbl, x) / ewZoneMax(tbl), txt: `기준 길이의 ${x.toFixed(2)}배` });
+    }
+    const r3 = ewRsiAt(c, idx[3]), r5 = ewRsiAt(c, idx[5]);
+    if (r3 != null && r5 != null) comps.push({ name: "5파 모멘텀(RSI 다이버전스)", v: r5 < r3 - 2 ? 0.9 : 0.55, txt: r5 < r3 - 2 ? "5파 RSI가 3파보다 낮음(약세 다이버전스)" : "다이버전스 미확인" });
+    const v3 = ewVol(c, idx[2], idx[3]), v5 = ewVol(c, idx[4], idx[5]);
+    comps.push({ name: "5파 거래량", v: v5 <= v3 ? 0.85 : 0.55, txt: v5 <= v3 ? "5파 거래량이 3파 이하(정상)" : "5파 거래량이 3파보다 큼" });
+  }
+  const base = comps.length ? comps.reduce((s, x) => s + x.v, 0) / comps.length : 0.6;
+  return { base, comps, rules, flags };
+}
+function ewVol(c, a, b) { let s = 0, n = 0; for (let i = a + 1; i <= b; i++) { s += c[i].volume || 0; n++; } return n ? s / n : 0; }
+function ewRsiAt(c, i) { return c[i] && typeof c[i].rsi === "number" ? c[i].rsi : null; }
+/* 채널링: 0-2선을 연장했을 때 4파 저점의 지지 여부 */
+function ewChannelScore(q, idx, c) {
+  if (idx.length < 5) return null;
+  const x0 = idx[0], x2 = idx[2], x4 = idx[4];
+  const slope = (q[2] - q[0]) / Math.max(1, x2 - x0);
+  const line4 = q[0] + slope * (x4 - x0);
+  const dist = (q[4] - line4) / Math.max(1e-9, Math.abs(q[3] - q[0]));
+  const ok = dist > -0.08;
+  return { name: "채널링(0-2 추세선 지지)", v: ok ? 0.9 : 0.45, txt: ok ? "4파 저점이 0-2 추세선 위(채널 유지)" : "4파 저점이 0-2 추세선 아래(채널 이탈)" };
+}
+
+/* 조정파 ABC(지그재그/플랫) 검증 */
+function ewScoreCorrective(q, idx, m, c, pre) {
+  const A = q[1] - q[0];
+  if (!(A > 0)) return null;
+  const rules = [], comps = [], flags = {};
+  if (m >= 2) {
+    const rB = (q[1] - q[2]) / A;
+    if (rB > 1.382 || rB < 0.1) return null;
+    flags.kind = rB >= 0.9 ? "flat" : "zigzag";
+    rules.push({ ok: true, hard: true, text: flags.kind === "flat" ? "B파가 A파의 90%+ 되돌림 → 플랫(Flat) 조정 후보" : "B파가 A파의 38.2~78.6% 되돌림 → 지그재그 후보", detail: `B파 되돌림 ${(rB * 100).toFixed(1)}%` });
+    if (flags.kind === "flat") {
+      const okB = rB <= 1.272 + 0.02;
+      rules.push({ ok: okB, hard: false, text: "플랫: B파는 A파의 1.272배(최대 1.382배) 이내", detail: `B/A = ${rB.toFixed(2)}` });
+      comps.push({ name: "플랫 B파 범위", v: okB ? 0.85 : 0.45, txt: `A파의 ${rB.toFixed(2)}배` });
+    } else comps.push({ name: "B파 되돌림", v: rB >= 0.382 && rB <= 0.786 ? 0.9 : 0.55, txt: `${(rB * 100).toFixed(1)}% (통상 38.2~78.6%)` });
+  }
+  if (m >= 3) {
+    const Cl = q[3] - q[2], cA = Cl / A;
+    if (cA < 0.3) return null;
+    comps.push({ name: "C파 길이", v: cA >= 0.618 && cA <= 1.7 ? (Math.abs(cA - 1) < 0.15 || Math.abs(cA - 1.272) < 0.15 || Math.abs(cA - 1.618) < 0.18 ? 1 : 0.75) : 0.4, txt: `A파의 ${cA.toFixed(2)}배 (1.0 / 1.272 / 1.618 부근이 유력)` });
+    if (flags.kind === "flat") {
+      const sub = q[3] > q[1] ? "익스팬디드(확장) 플랫" : "러닝(Running) 플랫";
+      flags.flatType = sub; rules.push({ ok: true, hard: false, text: `C파 결과 → ${sub}`, detail: q[3] > q[1] ? "C파가 A파 끝을 넘어섬" : "C파가 A파 끝을 못 넘음(강한 추세 신호)" });
+    }
+  }
+  if (pre) comps.push({ name: "앞선 충격 5파 이후의 조정", v: 0.95, txt: "직전에 완성된 5파 뒤에 나온 조정(맥락 양호)" });
+  const base = comps.length ? comps.reduce((s, x) => s + x.v, 0) / comps.length : 0.55;
+  return { base, comps, rules, flags };
+}
+
+/* 삼각수렴 ABCDE 후보 (4~5개 수축 레그) */
+function ewScoreTriangle(P, s, e) {
+  const legs = [];
+  for (let k = s; k < e; k++) legs.push(Math.abs(P[k + 1].p - P[k].p));
+  if (legs.length < 4) return null;
+  let contracting = true, ratios = [];
+  for (let k = 1; k < legs.length; k++) { const r = legs[k] / legs[k - 1]; ratios.push(r); if (r > 0.95 || r < 0.35) contracting = false; }
+  if (!contracting) return null;
+  const hs = [], ls = [];
+  for (let k = s; k <= e; k++) (P[k].t === "H" ? hs : ls).push(P[k].p);
+  const dn = hs.every((v, k) => k === 0 || v < hs[k - 1]), up = ls.every((v, k) => k === 0 || v > ls[k - 1]);
+  if (!(dn && up)) return null;
+  const avg = ratios.reduce((a, b) => a + b, 0) / ratios.length;
+  return { base: avg >= 0.55 && avg <= 0.85 ? 0.8 : 0.6, comps: [{ name: "수축 비율", v: 0.8, txt: `각 레그 평균 ${(avg * 100).toFixed(0)}%로 수축` }], rules: [{ ok: true, hard: false, text: "고점은 낮아지고 저점은 높아지는 수렴(ABCDE 삼각) 구조", detail: `레그 ${legs.length}개` }], flags: { widest: legs[0] } };
+}
+
+/* 후보 생성 */
+function ewCandidates(c, P, dg, rangeAll) {
+  const out = [], n = c.length, lastP = P.length - 1;
+  const ends = [lastP, lastP - 1].filter(e => e >= 1);
+  ends.forEach(e => {
+    for (let m = 1; m <= 5; m++) {
+      const s = e - m; if (s < 0) continue;
+      const dir = P[s].t === "L" ? 1 : -1;
+      const q = [], idx = [];
+      for (let k = 0; k <= m; k++) { q.push(dir * P[s + k].p); idx.push(P[s + k].i); }
+      const r = ewScoreImpulse(q, idx, m, c);
+      if (r) {
+        const sz = (Math.max(...q) - Math.min(...q)) / (rangeAll || 1);
+        const sig = EW_CLAMP(0.3 + 0.9 * sz, 0.3, 1.1);
+        const mw = [0, 0.5, 0.68, 0.9, 1.0, 1.0][m];
+        const rec = (n - 1 - idx[m]) <= Math.max(6, n * 0.12) ? 1 : 0.8;
+        out.push({ kind: r.flags.diagonal ? "diag" : "impulse", dir, m, s, e, degree: dg.k, pts: idx.map((i, k) => ({ i, p: dir * q[k] })), q, comps: r.comps, rules: r.rules, flags: r.flags, score: Math.max(0.01, r.base * sig * mw * rec), prov: !!P[e].prov });
+      }
+    }
+    for (let m = 1; m <= 3; m++) {
+      const s = e - m; if (s < 0) continue;
+      const dir = P[s].t === "H" ? -1 : 1;
+      const q = [], idx = [];
+      for (let k = 0; k <= m; k++) { q.push(dir * P[s + k].p); idx.push(P[s + k].i); }
+      let pre = false;
+      if (s - 5 >= 0) {
+        const dimp = -dir, qi = [], ii = [];
+        for (let k = 0; k <= 5; k++) { qi.push(dimp * P[s - 5 + k].p); ii.push(P[s - 5 + k].i); }
+        if (P[s - 5].t === (dimp > 0 ? "L" : "H")) { const pr = ewScoreImpulse(qi, ii, 5, c); pre = !!(pr && pr.base > 0.6); }
+      }
+      const r = ewScoreCorrective(q, idx, m, c, pre);
+      if (r) {
+        const sz = (Math.max(...q) - Math.min(...q)) / (rangeAll || 1);
+        const sig = EW_CLAMP(0.3 + 0.9 * sz, 0.3, 1.1);
+        const mw = [0, 0.4, 0.62, 0.85][m] * (pre ? 1.3 : 0.9);
+        const rec = (n - 1 - idx[m]) <= Math.max(6, n * 0.12) ? 1 : 0.8;
+        out.push({ kind: "abc", dir, m, s, e, degree: dg.k, pts: idx.map((i, k) => ({ i, p: dir * q[k] })), q, comps: r.comps, rules: r.rules, flags: r.flags, score: Math.max(0.01, r.base * sig * mw * rec), prov: !!P[e].prov });
+      }
+    }
+    for (const m of [4, 5]) {
+      const s = e - m; if (s < 0) continue;
+      const r = ewScoreTriangle(P, s, e);
+      if (r) {
+        const dir = P[s].t === "H" ? -1 : 1;
+        const idx = [], q = [];
+        for (let k = 0; k <= m; k++) { idx.push(P[s + k].i); q.push(dir * P[s + k].p); }
+        const sz = (Math.max(...q) - Math.min(...q)) / (rangeAll || 1);
+        out.push({ kind: "triangle", dir, m, s, e, degree: dg.k, pts: idx.map((i, k) => ({ i, p: dir * q[k] })), q, comps: r.comps, rules: r.rules, flags: r.flags, score: Math.max(0.01, r.base * EW_CLAMP(0.3 + 0.9 * sz, 0.3, 1) * (m === 4 ? 0.55 : 0.6)), prov: !!P[e].prov });
+      }
+    }
+  });
+  return out;
+}
+
+/* 다음 파동 목표·무효화·확인선 */
+function ewTargets(sc) {
+  const d = sc.dir, q = sc.q, m = sc.m;
+  const toP = v => d * v;
+  const zones = [], lines = [];
+  let invalid = null, confirm = null, warn = null, title = "", basis = "", next = "";
+  const mkZones = (table, base, len, sgn, pre) => table.forEach(z => {
+    const a = base + sgn * z[0] * len, b = base + sgn * z[1] * len;
+    zones.push({ lo: toP(Math.min(a, b)), hi: toP(Math.max(a, b)), prob: z[2], label: `${pre} ${(z[0] * 100).toFixed(1).replace(/\.0$/, "")}~${(z[1] * 100).toFixed(1).replace(/\.0$/, "")}%` });
+  });
+  if (sc.kind === "impulse" || sc.kind === "diag") {
+    const L1 = q[1] - q[0], L3 = m >= 3 ? q[3] - q[2] : 0;
+    if (m === 1) {
+      next = "2파(조정) 진행 중"; basis = "1파 상승분 대비 되돌림 구간 (토미 트레이딩 TV 확률표)";
+      mkZones(EW_ZONES.w2, q[1], L1, -1, "2파 되돌림");
+      invalid = { p: toP(q[0]), text: "1파 시작점 이탈 → 1파 카운트 약화(무효)" }; confirm = { p: toP(q[1]), text: "1파 고점 돌파 → 3파 출현 확률 상승" };
+    } else if (m === 2) {
+      next = "3파(추세) 진행 중"; basis = "1파 길이를 2파 끝에서 확장 (100%~261.8%~)";
+      mkZones(EW_ZONES.w3, q[2], L1, 1, "3파 확장");
+      invalid = { p: toP(q[0]), text: "1파 시작점 회귀 → 원래 1파일 확률 현저히 감소" }; confirm = { p: toP(q[1]), text: "1파 고점 돌파 → 3파 출현 확률 상승" };
+    } else if (m === 3) {
+      next = "4파(조정) 진행 중"; basis = "3파 상승분 대비 되돌림 구간";
+      mkZones(EW_ZONES.w4, q[3], L3, -1, "4파 되돌림");
+      invalid = { p: toP(q[1]), text: "1파 고점 아래로 겹침 → 충격 카운트 수정 필요(다이아고날 제외)" }; warn = { p: toP(q[2]), text: "2파 저점 이탈 시 3파 카운트 재검토" };
+      confirm = { p: toP(q[3]), text: "3파 고점 재돌파 → 4파 조정 종료·5파 시작 가능성" };
+    } else if (m === 4) {
+      const long3 = L3 > L1 * 1.618;
+      next = `5파(마지막 ${d > 0 ? "상승" : "하락"}) 진행 중`;
+      basis = long3 ? "긴 3파(3파>1파×1.618): 1파 길이를 4파 끝에서 확장" : "짧은 3파: 1파 시작~3파 끝 길이를 4파 끝에서 확장";
+      mkZones(long3 ? EW_ZONES.w5long : EW_ZONES.w5short, q[4], long3 ? L1 : (q[3] - q[0]), 1, "5파 확장");
+      [[0.618, "3파×0.618"], [1.0, "3파×1.0"], [1.618, "3파×1.618"]].forEach(([f, t]) => lines.push({ p: toP(q[4] + L3 * f), label: `기본표 ${t}`, kind: "ref" }));
+      invalid = { p: toP(q[1]), text: "4파가 1파 고점과 겹침 → 충격 카운트 수정" }; warn = { p: toP(q[4]), text: "4파 저점 이탈 시 5파 시나리오 재검토" };
+      confirm = { p: toP(q[3]), text: "3파 고점 돌파 → 5파 확정에 가까움(미돌파 시 절단 5파)" };
+    } else {
+      next = sc.flags.diagonal ? "종결 다이아고날 완성 후보 → 큰 조정 가능" : "5파 완성 후보 → 조정(A-B-C) 진행 가능";
+      basis = "5파 완성 후 통상 되돌림 구간 (참고용, 확률 아님)";
+      const tot = q[5] - q[0];
+      [[0.382, "0.382"], [0.5, "0.5"], [0.618, "0.618"]].forEach(([f, t]) => lines.push({ p: toP(q[5] - tot * f), label: `전체 상승 ${t} 되돌림`, kind: "ref" }));
+      lines.push({ p: toP(q[4]), label: "4파 저점(조정 목표 1순위)", kind: "ref" });
+      invalid = { p: toP(q[5]), text: "5파 고점 재돌파 → 5파 연장 또는 카운트 수정" }; confirm = { p: toP(q[4]), text: "4파 저점 이탈 → 조정 진행 확률 상승" };
+    }
+    sc.title = `${d > 0 ? "상승" : "하락"} 충격파 ${m}파 완료 후 ${next}`;
+  } else if (sc.kind === "abc") {
+    const A = q[1] - q[0];
+    if (m === 1) {
+      next = "B파(되돌림) 진행"; basis = "A파 대비 B파 되돌림 (지그재그 38.2~78.6% / 플랫 90~127.2%)";
+      [[0.382, "지그재그"], [0.618, "지그재그"], [0.786, "지그재그"], [0.9, "플랫"], [1.0, "플랫"], [1.272, "플랫 상한"]].forEach(([f, t]) => lines.push({ p: toP(q[1] - A * f), label: `B파 ${f} (${t})`, kind: "ref" }));
+      invalid = { p: toP(q[0] - A * 0.382), text: "B파가 A파의 1.382배 초과 → ABC 카운트 무효" }; confirm = { p: toP(q[1]), text: "A파 끝 돌파 → 조정이 아닌 새 추세 가능" };
+    } else if (m === 2) {
+      next = "C파 진행"; basis = "A파 길이를 B파 끝에서 확장 (1.0 / 1.272 / 1.618)";
+      [[0.618, 1.0, "C=0.618~1.0×A"], [1.0, 1.272, "C=1.0~1.272×A"], [1.272, 1.618, "C=1.272~1.618×A"]].forEach(([a, b, t]) => zones.push({ lo: toP(q[2] + A * a), hi: toP(q[2] + A * b), prob: null, label: t }));
+      invalid = { p: toP(q[2]), text: "B파 끝 이탈 → ABC 카운트 재검토" }; confirm = { p: toP(q[1]), text: "A파 끝 돌파(C파 확장) → 조정 막바지 가능" };
+    } else {
+      next = "조정 종료 후 신규 충격 1파 시작 가능"; basis = "C파 완성 후 반전 확인 구간";
+      invalid = { p: toP(q[3]), text: "C파 끝 재이탈 → 조정 확장(더 복잡한 조정) 가능" }; confirm = { p: toP(q[2]), text: "B파 끝 돌파 → 조정 종료·추세 전환 확률 상승" };
+    }
+    const kindTxt = sc.flags.kind === "flat" ? (sc.flags.flatType || "플랫") : "지그재그";
+    sc.title = `${d > 0 ? "상승" : "하락"} 조정 A-B-C(${kindTxt}) ${m === 3 ? "완료 후" : m === 2 ? "중 C파" : "중 B파"} · ${next}`;
+  } else {
+    next = "마지막 E파 → 수렴 돌파 대기"; basis = "삼각수렴: 가장 넓은 레그 길이만큼의 돌파 목표(참고)";
+    const w = sc.flags.widest || 0; const last = q[q.length - 1];
+    lines.push({ p: toP(last + w), label: "돌파 목표(최대 레그)", kind: "ref" });
+    invalid = { p: toP(q[q.length - 2]), text: "수렴선 반대방향 이탈 → 삼각 카운트 재검토" }; confirm = { p: toP(last), text: "수렴 상단/하단 돌파로 방향 확인" };
+    sc.title = `${d > 0 ? "상승" : "하락"}형 ABCDE 삼각수렴 · ${next}`;
+  }
+  return { zones, lines, invalid, confirm, warn, next, basis };
+}
+
+/* 채널 */
+function ewChannels(sc) {
+  const out = [], p = sc.pts;
+  if (sc.kind === "impulse" && sc.m >= 2) out.push({ a: p[0], b: p[2], par: p[1], label: "0-2 채널(3파)" });
+  if (sc.kind === "impulse" && sc.m >= 4) out.push({ a: p[2], b: p[4], par: p[3], label: "2-4 채널(5파)" });
+  if (sc.kind === "diag" && sc.m >= 4) { out.push({ a: p[1], b: p[3], par: p[2], label: "1-3 추세선" }); out.push({ a: p[0], b: p[2], par: p[4], label: "2-4 추세선" }); }
+  return out;
+}
+
+/* 메인: 시나리오 산출 */
+function ewAnalyze(c) {
+  const n = c.length;
+  if (n < 30) return { scenarios: [], pivots: [], degrees: [] };
+  const atr = ewAtrPct(c);
+  let hi = -Infinity, lo = Infinity; c.forEach(x => { hi = Math.max(hi, x.high); lo = Math.min(lo, x.low); });
+  const rangeAll = hi - lo;
+  const degs = [{ k: "소", pct: Math.max(0.03, atr * 2.8) }, { k: "중", pct: Math.max(0.055, atr * 4.8) }, { k: "대", pct: Math.max(0.1, atr * 8.5) }];
+  let all = [], pivBy = {};
+  degs.forEach(dg => { const P = ewZigzag(c, dg.pct); pivBy[dg.k] = P; if (P.length >= 3) all = all.concat(ewCandidates(c, P, dg, rangeAll)); });
+  const seen = new Map();
+  all.sort((a, b) => b.score - a.score).forEach(s => {
+    const sig = `${s.kind}|${s.dir}|${s.pts[0].i}|${s.pts[s.pts.length - 1].i}`;
+    if (!seen.has(sig)) seen.set(sig, s);
+  });
+  let list = Array.from(seen.values());
+  /* 같은 (유형·방향·끝점)은 하나만, 상위 4개 + 다양성 확보 */
+  const pick = [], usedEnd = new Set();
+  for (const s of list) {
+    const k = `${s.kind}|${s.dir}|${s.pts[s.pts.length - 1].i}`;
+    if (usedEnd.has(k)) continue;
+    const near = pick.some(x => x.kind === s.kind && x.dir === s.dir && Math.abs(x.pts[x.pts.length - 1].i - s.pts[s.pts.length - 1].i) <= 2);
+    if (near) continue;
+    usedEnd.add(k); pick.push(s);
+    if (pick.length >= 4) break;
+  }
+  const sum = pick.reduce((a, s) => a + s.score * s.score, 0) || 1;
+  pick.forEach(s => { s.prob = Math.round((s.score * s.score / sum) * 100); s.tg = ewTargets(s); s.channels = ewChannels(s); });
+  /* 확률 합 100 보정 */
+  const tot = pick.reduce((a, s) => a + s.prob, 0); if (pick.length && tot !== 100) pick[0].prob += (100 - tot);
+  return { scenarios: pick, pivots: pivBy, degrees: degs, atr };
+}
+
+/* 세부 파동(i~v / a~c) 라벨 */
+function ewSubLabels(c, a, b, dirUp, pct, impulsive) {
+  if (b - a < 6) return [];
+  const sl = c.slice(a, b + 1);
+  const P = ewZigzag(sl, Math.max(0.012, pct / 3.4));
+  const inner = P.filter(x => x.i > 0 && x.i < sl.length - 1).map(x => ({ i: x.i + a, p: x.p, t: x.t }));
+  const labs = impulsive ? ["i", "ii", "iii", "iv", "v"] : ["a", "b", "c"];
+  const out = [];
+  const take = inner.slice(0, labs.length - 1);
+  take.forEach((x, k) => out.push({ i: x.i, p: x.p, t: x.t, label: labs[k] }));
+  if (take.length >= 2) out.push({ i: b, p: dirUp ? c[b].high : c[b].low, t: dirUp ? "H" : "L", label: labs[Math.min(labs.length - 1, take.length)] });
+  return out;
+}
+
+/* 피보나치 */
+const EW_RET = [0, 0.236, 0.382, 0.5, 0.618, 0.786, 0.886, 1];
+const EW_EXT = [1.272, 1.414, 1.618, 2.0, 2.618];
+function ewFibLevels(a, b, c3) {
+  /* a→b 스윙. 되돌림은 b에서 a쪽으로, 확장은 (a,b,c3) 3점 확장 */
+  const len = b.p - a.p, up = len > 0, out = [];
+  EW_RET.forEach(r => out.push({ r, p: b.p - len * r, kind: "ret", label: `되돌림 ${r}` }));
+  if (c3) { const base = c3.p; EW_EXT.forEach(r => out.push({ r, p: base + len * r, kind: "ext", label: `확장 ${r}(C기준)` })); }
+  else EW_EXT.forEach(r => out.push({ r, p: a.p + len * r, kind: "ext", label: `확장 ${r}` }));
+  return { levels: out, up, len };
+}
+function ewConfluence(levels, tolPct) {
+  const sorted = levels.slice().sort((x, y) => x.p - y.p), out = [];
+  let grp = [];
+  const flush = () => { if (grp.length >= 2) { const avg = grp.reduce((s, x) => s + x.p, 0) / grp.length; out.push({ p: avg, n: grp.length, items: grp.map(x => x.src + " " + x.label) }); } grp = []; };
+  sorted.forEach(l => { if (!grp.length || Math.abs(l.p - grp[0].p) / Math.max(1e-9, grp[0].p) <= tolPct) grp.push(l); else { flush(); grp = [l]; } });
+  flush();
+  return out;
+}
+
+/* =====================================================================
+   🎓 얼리엇 전문 분석 · 피보나치 보기 : 화면(UI)/차트
+   ===================================================================== */
+const EW = {
+  open: false, tab: "wave", tf: "D", candles: [], scen: [], sel: 0, res: null,
+  vs: 0, ve: 0, hover: -1, drag: null, longDaily: null, longSym: "", srcNote: "",
+  tog: { sub: true, chan: true, zone: true, lines: true, alt: true },
+  fib: { anchor: "auto", manual: [], picking: false, showExt: true, showConf: true, showEW: true }
+};
+const ewFmt = v => (state.currency === "KRW" ? Math.round(v).toLocaleString("ko-KR") : Number(v).toFixed(2));
+const ewPct = (v, base) => ((v - base) / base * 100);
+const ewDistHtml = (p, cur) => { const d = ewPct(p, cur); return `<span class="${d >= 0 ? "ew-up" : "ew-dn"}">${d >= 0 ? "+" : ""}${d.toFixed(1)}%</span>`; };
+
+/* ---------- 데이터 ---------- */
+function ewAggregate(daily, tf) {
+  if (!daily || !daily.length) return [];
+  if (tf === "D") return daily.slice(-320);
+  const keyOf = d => {
+    const ds = String(d).slice(0, 10);
+    if (tf === "M") return ds.slice(0, 7);
+    const dt = new Date(ds + "T00:00:00Z"); const diff = (dt.getUTCDay() + 6) % 7; dt.setUTCDate(dt.getUTCDate() - diff);
+    return dt.toISOString().slice(0, 10);
+  };
+  const out = []; let cur = null, ck = "";
+  daily.forEach(x => {
+    const k = keyOf(x.date);
+    if (k !== ck) { cur = { date: String(x.date).slice(0, 10), open: x.open, high: x.high, low: x.low, close: x.close, volume: x.volume || 0 }; out.push(cur); ck = k; }
+    else { cur.high = Math.max(cur.high, x.high); cur.low = Math.min(cur.low, x.low); cur.close = x.close; cur.volume += (x.volume || 0); cur.date = String(x.date).slice(0, 10); }
+  });
+  return out.slice(tf === "W" ? -170 : -100);
+}
+async function ewFetchLong() {
+  const sym = state.symbol;
+  if (EW.longSym === sym) return;
+  EW.longSym = sym; EW.longDaily = null;
+  try {
+    const ctl = new AbortController(); const tm = setTimeout(() => ctl.abort(), 7000);
+    const res = await fetch(`${WORKER_ORIGIN}/api/chart?symbol=${encodeURIComponent(sym)}&range=5Y&t=${Date.now()}`, { signal: ctl.signal });
+    clearTimeout(tm);
+    const data = await res.json();
+    if (res.ok && data.ok && Array.isArray(data.candles) && data.candles.length > (state.dailySeries?.length || 0) + 20) EW.longDaily = data.candles;
+  } catch (_) { /* 1년 데이터 사용 */ }
+}
+function ewSrcDaily() { return (EW.longSym === state.symbol && EW.longDaily) ? EW.longDaily : state.dailySeries; }
+
+/* ---------- 열기/닫기/재계산 ---------- */
+async function ewOpen(tab) {
+  EW.open = true; EW.tab = tab || EW.tab;
+  $("ewOverlay").classList.add("open"); document.body.style.overflow = "hidden";
+  ewBindOnce();
+  ewReload(true);
+  await ewFetchLong();
+  if (EW.open) ewReload(false);
+}
+function ewClose() { EW.open = false; $("ewOverlay").classList.remove("open"); document.body.style.overflow = ""; }
+function ewReload(resetView) {
+  const daily = ewSrcDaily() || [];
+  const raw = ewAggregate(daily, EW.tf);
+  EW.candles = enrichIndicators(raw);
+  EW.res = ewAnalyze(EW.candles);
+  EW.scen = EW.res.scenarios || [];
+  if (EW.sel >= EW.scen.length) EW.sel = 0;
+  const n = EW.candles.length;
+  if (resetView || !EW.ve) { ewResetView(); }
+  const isLong = EW.longDaily && EW.longSym === state.symbol;
+  EW.srcNote = `${n}개 ${EW.tf === "D" ? "일" : EW.tf === "W" ? "주" : "월"}봉 · ${isLong ? "장기(5년) 데이터" : "최근 1년 데이터"}`;
+  $("ewTitle").textContent = `🎓 ${state.stockName} (${state.symbol})`;
+  $("ewSrc").textContent = EW.srcNote;
+  $("ewSym").value = state.stockName;
+  document.querySelectorAll("#ewTabs button").forEach(b => b.classList.toggle("active", b.dataset.ewtab === EW.tab));
+  document.querySelectorAll("#ewTfs button").forEach(b => b.classList.toggle("active", b.dataset.tf === EW.tf));
+  ewRenderToolbar(); ewRenderPanels(); ewDraw();
+}
+function ewResetView() {
+  const n = EW.candles.length; if (!n) return;
+  const show = Math.min(n, EW.tf === "D" ? 170 : EW.tf === "W" ? 110 : 80);
+  EW.vs = Math.max(0, n - show); EW.ve = n - 1 + Math.max(6, show * 0.26);
+}
+function ewZoom(f, cx) {
+  const n = EW.candles.length; if (!n) return;
+  const span = EW.ve - EW.vs, mid = cx != null ? cx : (EW.vs + EW.ve) / 2;
+  let ns = Math.max(12, Math.min(n * 2.2, span * f));
+  const ratio = (mid - EW.vs) / span;
+  EW.vs = mid - ns * ratio; EW.ve = EW.vs + ns;
+  ewDraw();
+}
+
+/* ---------- 툴바 ---------- */
+function ewRenderToolbar() {
+  const t = EW.tog, f = EW.fib;
+  const chip = (k, label, on) => `<button class="ew-chip ${on ? "on" : ""}" data-ewtog="${k}">${label}</button>`;
+  let h = `<button class="ew-tool" onclick="ewZoom(0.75)">🔍 +</button><button class="ew-tool" onclick="ewZoom(1.33)">🔎 −</button><button class="ew-tool" onclick="ewResetView();ewDraw()">↺ 최근</button><button class="ew-tool" onclick="EW.vs=0;EW.ve=EW.candles.length+8;ewDraw()">전체</button><span style="width:8px"></span>`;
+  if (EW.tab === "wave") {
+    h += chip("sub", "세부 파동 (i~v)", t.sub) + chip("chan", "채널·추세선", t.chan) + chip("zone", "목표 구간·확률", t.zone) + chip("lines", "무효화·확인선", t.lines) + chip("alt", "대안 카운트", t.alt);
+  } else {
+    h += `<button class="ew-tool ${f.anchor === "auto" ? "on" : ""}" onclick="ewFibAnchor('auto')">자동(최근 스윙)</button>
+      <button class="ew-tool ${f.anchor === "prev" ? "on" : ""}" onclick="ewFibAnchor('prev')">직전 스윙</button>
+      <button class="ew-tool ${f.anchor === "big" ? "on" : ""}" onclick="ewFibAnchor('big')">큰 스윙(저↔고)</button>
+      <button class="ew-tool ${f.anchor === "manual" ? "on" : ""}" onclick="ewFibAnchor('manual')">${f.picking ? "차트에서 2점 클릭…" : "수동 2점 지정"}</button>
+      <span style="width:6px"></span>` + chip("fext", "확장 레벨", f.showExt) + chip("fconf", "중첩(★) 구간", f.showConf) + chip("few", "엘리엇 파동선 겹쳐보기", f.showEW);
+  }
+  $("ewToolbar").innerHTML = h;
+  $("ewToolbar").querySelectorAll("[data-ewtog]").forEach(b => b.addEventListener("click", () => {
+    const k = b.dataset.ewtog;
+    if (k === "fext") f.showExt = !f.showExt; else if (k === "fconf") f.showConf = !f.showConf; else if (k === "few") f.showEW = !f.showEW; else t[k] = !t[k];
+    ewRenderToolbar(); ewDraw(); if (EW.tab === "fib") ewRenderPanels();
+  }));
+}
+function ewFibAnchor(a) {
+  EW.fib.anchor = a;
+  if (a === "manual") { EW.fib.manual = []; EW.fib.picking = true; } else EW.fib.picking = false;
+  ewRenderToolbar(); ewRenderPanels(); ewDraw();
+}
+
+/* ---------- 피보나치 앵커 ---------- */
+function ewFibSetup() {
+  const c = EW.candles; if (c.length < 20) return null;
+  const f = EW.fib;
+  const mid = (EW.res.pivots["중"] && EW.res.pivots["중"].length >= 3) ? EW.res.pivots["중"] : (EW.res.pivots["소"] || []);
+  const P = mid.map(x => ({ i: x.i, p: x.p, t: x.t }));
+  let a = null, b = null, c3 = null, note = "";
+  if (f.anchor === "manual") {
+    if (f.manual.length === 2) { [a, b] = f.manual.slice().sort((x, y) => x.i - y.i); note = "수동 지정 스윙"; }
+    else return { waiting: true };
+  } else if (f.anchor === "big") {
+    let hi = 0, lo = 0; c.forEach((x, i) => { if (x.high > c[hi].high) hi = i; if (x.low < c[lo].low) lo = i; });
+    a = lo < hi ? { i: lo, p: c[lo].low } : { i: hi, p: c[hi].high }; b = lo < hi ? { i: hi, p: c[hi].high } : { i: lo, p: c[lo].low };
+    note = "전체 기간의 최저점↔최고점 큰 스윙";
+  } else {
+    const off = f.anchor === "prev" ? 1 : 0;
+    if (P.length < 3 + off) return null;
+    const L = P.length;
+    a = P[L - 3 - off]; b = P[L - 2 - off]; c3 = P[L - 1 - off];
+    note = f.anchor === "prev" ? "직전 스윙(A→B, 되돌림 C)" : "최근 스윙(A→B, 되돌림 C)";
+  }
+  if (!a || !b) return null;
+  const fib = ewFibLevels(a, b, c3);
+  return { a, b, c3, fib, note };
+}
+/* 중첩 구간 계산 */
+function ewConfluenceSet(fs) {
+  const lv = []; const cur = EW.candles[EW.candles.length - 1].close;
+  fs.fib.levels.forEach(l => { if (l.r !== 0 && l.r !== 1) lv.push({ p: l.p, label: l.label, src: "Fib" }); });
+  /* 직전 스윙의 되돌림 */
+  const mid = (EW.res.pivots["중"] || []);
+  if (mid.length >= 5 && EW.fib.anchor !== "manual" && EW.fib.anchor !== "big") {
+    const L = mid.length, sh = EW.fib.anchor === "prev" ? 2 : 1;
+    const a2 = mid[L - 3 - sh], b2 = mid[L - 2 - sh];
+    if (a2 && b2) ewFibLevels(a2, b2, null).levels.filter(l => l.kind === "ret" && l.r > 0 && l.r < 1).forEach(l => lv.push({ p: l.p, label: l.label, src: "직전스윙" }));
+  }
+  const sc = EW.scen[EW.sel];
+  if (sc && sc.tg) { sc.tg.zones.forEach(z => { lv.push({ p: z.lo, label: z.label + "(하단)", src: "엘리엇" }); lv.push({ p: z.hi, label: z.label + "(상단)", src: "엘리엇" }); }); sc.tg.lines.forEach(l => lv.push({ p: l.p, label: l.label, src: "엘리엇" })); }
+  (EW.res.pivots["중"] || []).slice(-8).forEach(x => lv.push({ p: x.p, label: x.t === "H" ? "스윙 고점" : "스윙 저점", src: "S/R" }));
+  const groups = ewConfluence(lv, 0.007).filter(g => new Set(g.items.map(s => s.split(" ")[0])).size >= 2);
+  return groups.filter(g => Math.abs(g.p - cur) / cur < 0.4).sort((a, b) => b.n - a.n || Math.abs(a.p - cur) - Math.abs(b.p - cur)).slice(0, 8);
+}
+
+/* ---------- 패널(분석 텍스트) ---------- */
+function ewEasyText(sc) {
+  const up = sc.dir > 0, m = sc.m, w = up ? "상승" : "하락";
+  if (sc.kind === "impulse" || sc.kind === "diag") {
+    return ({
+      1: `첫 번째 ${w}(1파)가 나온 뒤 숨 고르기(2파)를 할 수 있는 자리예요. 아직은 1파인지 확정하기 이른 초기 단계입니다.`,
+      2: `1파 ${w} 후 2파 조정이 끝나고 큰 ${w}(3파)가 시작될 수 있는 자리예요. 1파 ${up ? "고점" : "저점"}을 넘어서면 가능성이 커집니다.`,
+      3: `힘이 가장 센 3파가 끝나고 쉬어가는 4파로 넘어가는 자리일 수 있어요. 4파는 1파 영역을 침범하지 않아야 합니다.`,
+      4: `4파 조정이 끝나고 마지막 ${w}(5파)를 시도하는 자리일 수 있어요. 5파는 보통 힘이 약해지는 구간이라 욕심은 금물입니다.`,
+      5: `${w} 5파가 마무리됐을 수 있는 자리예요. 이후엔 되돌림(A-B-C 조정)이 나올 가능성에 대비해야 합니다.`
+    })[m];
+  }
+  if (sc.kind === "abc") return m === 1 ? `큰 흐름의 되돌림(조정) 첫 파동(A)이 나온 뒤 B파 반등/되돌림을 보는 자리예요.` : m === 2 ? `B파가 끝나고 마지막 C파가 진행될 수 있는 자리예요. C파는 보통 A파와 비슷한 길이(1.0~1.618배)로 나옵니다.` : `A-B-C 조정이 한 바퀴 끝난 자리일 수 있어요. B파 고점(저점) 돌파 여부로 조정 종료를 확인합니다.`;
+  return `고점은 낮아지고 저점은 높아지는 삼각수렴 구간이에요. 수렴이 끝나는 쪽으로 힘이 크게 터질 수 있어 돌파 방향을 확인해야 합니다.`;
+}
+function ewWaveLabels(sc) {
+  if (sc.kind === "abc") return ["0", "A", "B", "C"];
+  if (sc.kind === "triangle") return ["0", "A", "B", "C", "D", "E"];
+  return ["0", "1", "2", "3", "4", "5"];
+}
+function ewRenderPanels() {
+  const el = $("ewPanels"); const c = EW.candles;
+  if (c.length < 30) { el.innerHTML = `<div class="ew-card wide"><h3>데이터 부족</h3>분석에는 최소 30개 이상의 봉이 필요합니다. 일봉으로 보거나 다른 종목/장기 데이터를 확인해 주세요.</div>`; return; }
+  const cur = c[c.length - 1].close;
+  if (EW.tab === "fib") { el.innerHTML = ewFibPanelsHtml(cur); return; }
+  const sc = EW.scen[EW.sel];
+  if (!sc) { el.innerHTML = `<div class="ew-card wide"><h3>🌊 파동 구조 미확정</h3>뚜렷한 파동 구조를 찾지 못했습니다. 횡보/불규칙 구간일 수 있어요. 더 긴 시간봉(주봉/월봉)에서 큰 구조를 먼저 확인해 보세요.</div>`; return; }
+  const tg = sc.tg, labs = ewWaveLabels(sc);
+  /* 시나리오 카드 */
+  let h = `<div class="ew-card wide"><h3>🧭 시나리오 카운트 — 정답은 없고, 가능성이 높은 순서로 확인합니다</h3><div class="ew-scn">` +
+    EW.scen.map((s, k) => `<div class="ew-scn-card ${k === EW.sel ? "sel" : ""}" onclick="EW.sel=${k};ewRenderPanels();ewDraw();">
+      <div><span class="ew-pill ${s.dir > 0 ? "r" : "g"}">${s.dir > 0 ? "상승 관점" : "하락 관점"}</span><span class="ew-pill">${s.kind === "abc" ? "조정 ABC" : s.kind === "triangle" ? "삼각수렴" : s.kind === "diag" ? "다이아고날" : "충격파"}</span><span class="ew-pill y">${s.degree}파동 규모</span></div>
+      <div style="font-weight:800;margin-top:4px;">${k === 0 ? "주 시나리오 · " : "대안 " + k + " · "}${escapeHtml(s.title)}</div>
+      <div class="ew-bar"><i style="width:${s.prob}%"></i></div>
+      <div class="ew-note">시나리오 유력도 <strong>${s.prob}%</strong> (규칙·피보나치·거래량 점수 기준 상대값)</div></div>`).join("") + `</div></div>`;
+  /* 현재 위치 */
+  const wt = sc.pts.map((p, k) => k === 0 ? null : { from: sc.pts[k - 1], to: p, label: labs[k] }).filter(Boolean);
+  h += `<div class="ew-card"><h3>📍 현재 위치 — ${escapeHtml(sc.title)}</h3>
+    <div style="background:#f5f3ff;border-radius:10px;padding:8px 10px;margin-bottom:8px;">💬 <strong>쉽게 말하면:</strong> ${ewEasyText(sc)}</div>
+    <table class="ew-tbl"><tr><th>파동</th><th>시작→끝</th><th>폭</th><th>기간</th></tr>` +
+    wt.map(w => `<tr><td><strong>${w.label}</strong></td><td>${ewFmt(w.from.p)} → ${ewFmt(w.to.p)}</td><td>${ewDistHtml(w.to.p, w.from.p)}</td><td>${w.to.i - w.from.i}봉</td></tr>`).join("") + `</table>
+    <div class="ew-note" style="margin-top:6px;">현재가 ${ewFmt(cur)} · 마지막 확정 지점에서 ${ewDistHtml(cur, sc.pts[sc.pts.length - 1].p)} ${sc.prov ? " · (마지막 점은 아직 진행 중인 미확정 고점/저점)" : ""}</div></div>`;
+  /* 규칙 검증 */
+  h += `<div class="ew-card"><h3>✅ 엘리엇 규칙 검증 & 가이드라인 점수</h3><table class="ew-tbl">` +
+    sc.rules.map(r => `<tr><td class="${r.ok ? "ew-ok" : "ew-no"}">${r.ok ? "✔" : "✖"}</td><td>${r.text}<div class="ew-note">${r.detail}</div></td></tr>`).join("") + `</table>
+    <div style="margin-top:8px;font-weight:800;">가이드라인 (충족도)</div>` +
+    sc.comps.map(x => `<div style="margin-top:4px;">${x.name} <span class="ew-note">— ${x.txt}</span><div class="ew-bar"><i style="width:${Math.round(x.v * 100)}%;background:${x.v >= 0.75 ? "linear-gradient(90deg,#34d399,#059669)" : x.v >= 0.5 ? "linear-gradient(90deg,#fcd34d,#f59e0b)" : "linear-gradient(90deg,#fda4af,#e11d48)"}"></i></div></div>`).join("") + `</div>`;
+  /* 목표 구간 */
+  h += `<div class="ew-card"><h3>🎯 ${escapeHtml(tg.next)} — 목표 구간·확률</h3><div class="ew-note" style="margin-bottom:6px;">기준: ${escapeHtml(tg.basis)}</div>`;
+  if (tg.zones.length) {
+    h += `<table class="ew-tbl"><tr><th>구간</th><th>가격</th><th>현재가 대비</th><th>확률</th></tr>` +
+      tg.zones.map(z => `<tr><td>${escapeHtml(z.label)}</td><td>${ewFmt(z.lo)} ~ ${ewFmt(z.hi)}</td><td>${ewDistHtml((z.lo + z.hi) / 2, cur)}</td><td>${z.prob != null ? `<strong>${z.prob}%</strong>` : "참고"}</td></tr>`).join("") + `</table>`;
+  }
+  if (tg.lines.length) h += `<table class="ew-tbl" style="margin-top:6px;">` + tg.lines.map(l => `<tr><td>${escapeHtml(l.label)}</td><td>${ewFmt(l.p)}</td><td>${ewDistHtml(l.p, cur)}</td></tr>`).join("") + `</table>`;
+  if (!tg.zones.length && !tg.lines.length) h += `<div class="ew-note">이 단계는 확률 구간 대신 아래 무효화·확인선으로 대응합니다.</div>`;
+  h += `<div class="ew-note" style="margin-top:6px;">※ 구간별 확률은 토미 트레이딩 TV '엘리엇 파동 이론 기본 개념' 자료의 통계 분포를 따릅니다. 절대적 예측이 아닙니다.</div></div>`;
+  /* 대응 */
+  const inv = tg.invalid, cf = tg.confirm, wn = tg.warn;
+  const mainZone = tg.zones.filter(z => z.prob != null).sort((a, b) => b.prob - a.prob)[0];
+  let rr = "";
+  if (inv && mainZone) {
+    const tp = (mainZone.lo + mainZone.hi) / 2, risk = Math.abs(cur - inv.p), rew = Math.abs(tp - cur);
+    const goodDir = (tp - cur) * (cur - inv.p) > 0;
+    if (risk > 0 && goodDir) rr = `<tr><td>손익비(참고)</td><td>진입 ${ewFmt(cur)} → 1차 목표 ${ewFmt(tp)} / 손절(무효화) ${ewFmt(inv.p)} ⇒ <strong>1 : ${(rew / risk).toFixed(1)}</strong></td></tr>`;
+  }
+  h += `<div class="ew-card"><h3>🛡️ 무효화 · 확인 · 시나리오 대응</h3><table class="ew-tbl">
+    ${inv ? `<tr><td class="ew-no">무효화</td><td><strong>${ewFmt(inv.p)}</strong> ${ewDistHtml(inv.p, cur)}<div class="ew-note">${inv.text}</div></td></tr>` : ""}
+    ${wn ? `<tr><td class="ew-pill y" style="background:#fef3c7">경계선</td><td><strong>${ewFmt(wn.p)}</strong> ${ewDistHtml(wn.p, cur)}<div class="ew-note">${wn.text}</div></td></tr>` : ""}
+    ${cf ? `<tr><td class="ew-ok">확인</td><td><strong>${ewFmt(cf.p)}</strong> ${ewDistHtml(cf.p, cur)}<div class="ew-note">${cf.text}</div></td></tr>` : ""}
+    ${rr}</table>
+    <div class="ew-note" style="margin-top:8px;">💡 <strong>읽는 법:</strong> 가격이 확인선을 넘으면 이 시나리오의 유력도가 올라가고, 무효화선을 이탈하면 대안 시나리오(위 카드)로 갈아탑니다. 한 가지 카운트만 고집하지 않는 것이 핵심입니다.</div></div>`;
+  /* 안내 */
+  h += `<div class="ew-card wide"><h3>📚 이 분석을 보는 방법 (토미 트레이딩 TV 방법론 반영)</h3><div class="ew-note" style="font-size:.8rem;">
+    ① 엘리엇은 "다음에 무조건 이렇게 된다"가 아니라 <strong>시나리오별 확률</strong>로 접근합니다. 상승 관점·하락 관점 카운트를 함께 보고, 가격이 어느 고/저점을 이탈하는지에 따라 유력도를 조정하세요.<br>
+    ② 필수 규칙 3가지: (1) 2파는 1파 시작점을 이탈하지 않는다 (2) 3파는 1·3·5파 중 가장 짧지 않다 (3) 4파는 1파 고점과 겹치지 않는다(다이아고날은 예외, 5파·A·C파에서만 가능). 규칙 위반 카운트는 자동으로 제외됩니다.<br>
+    ③ 피보나치는 <strong>하나의 기준</strong>일 뿐입니다. 매물대·추세선·채널·거래량·RSI 다이버전스가 겹치는 곳(컨플루언스)을 함께 보세요.<br>
+    ④ 플랫(B파가 A파 90%+ 되돌림, 최대 1.272~1.382배), 절단(5파가 3파 고점 미돌파), 다이아고날, ABCDE 삼각수렴을 자동 후보로 검토합니다. WXY(복합 조정)는 자동 카운트하지 않으니 ABC가 연속될 때 직접 확인하세요.<br>
+    ⑤ 자동 카운트는 <strong>후보</strong>입니다. 실전 판단·손익은 본인 책임이며 투자 권유가 아닙니다.</div></div>`;
+  el.innerHTML = h;
+}
+function ewFibPanelsHtml(cur) {
+  const fs = ewFibSetup();
+  if (!fs) return `<div class="ew-card wide"><h3>📐 피보나치</h3>스윙을 찾지 못했습니다. '큰 스윙' 또는 '수동 2점 지정'을 사용해 보세요.</div>`;
+  if (fs.waiting) return `<div class="ew-card wide"><h3>📐 수동 2점 지정</h3>차트에서 스윙의 <strong>시작점</strong>과 <strong>끝점</strong>을 차례로 클릭하세요. (${EW.fib.manual.length}/2)</div>`;
+  const conf = EW.fib.showConf ? ewConfluenceSet(fs) : [];
+  const confP = conf.map(g => g.p);
+  const isConf = p => conf.find(g => Math.abs(g.p - p) / p <= 0.007);
+  const rows = fs.fib.levels.filter(l => EW.fib.showExt || l.kind === "ret").sort((a, b) => b.p - a.p);
+  let h = `<div class="ew-card"><h3>📐 피보나치 레벨 — ${escapeHtml(fs.note)}</h3>
+    <div class="ew-note">A ${ewFmt(fs.a.p)} → B ${ewFmt(fs.b.p)}${fs.c3 ? ` → C ${ewFmt(fs.c3.p)}` : ""} (${fs.fib.up ? "상승" : "하락"} 스윙, 폭 ${ewFmt(Math.abs(fs.fib.len))})</div>
+    <table class="ew-tbl"><tr><th>레벨</th><th>가격</th><th>현재가 대비</th><th></th></tr>` +
+    rows.map(l => { const cf = isConf(l.p); const near = Math.abs(l.p - cur) / cur < 0.015;
+      return `<tr style="${l.r === 0.618 || l.r === 0.382 ? "background:#fffbeb;" : ""}"><td>${l.label}${l.r === 0.618 ? " ⭐황금비" : ""}</td><td>${ewFmt(l.p)}</td><td>${ewDistHtml(l.p, cur)}</td><td>${cf ? `<span class="ew-pill y">★ 중첩 ${cf.n}</span>` : ""}${near ? `<span class="ew-pill r">현재가 근접</span>` : ""}</td></tr>`; }).join("") + `</table></div>`;
+  h += `<div class="ew-card"><h3>★ 컨플루언스(중첩) 구간</h3>` + (conf.length ? `<table class="ew-tbl"><tr><th>가격</th><th>현재가 대비</th><th>겹치는 근거</th></tr>` +
+    conf.map(g => `<tr><td><strong>${ewFmt(g.p)}</strong></td><td>${ewDistHtml(g.p, cur)}</td><td class="ew-note">${g.items.slice(0, 4).map(escapeHtml).join(" · ")}</td></tr>`).join("") + `</table>` : `<div class="ew-note">서로 다른 근거(피보나치·엘리엇 목표·직전 스윙·스윙 고저점)가 겹치는 구간이 아직 없습니다.</div>`) +
+    `<div class="ew-note" style="margin-top:6px;">여러 근거가 겹칠수록 지지/저항·목표 구간으로서의 신뢰도가 올라갑니다.</div></div>`;
+  h += `<div class="ew-card wide"><h3>📚 피보나치 활용 요령</h3><div class="ew-note" style="font-size:.8rem;">
+    · <strong>되돌림</strong>: 직전 큰 움직임(A→B)이 끝난 뒤 얼마나 되돌리는지 봅니다. 0.382·0.5·0.618이 핵심, 0.786은 마지막 방어선입니다.<br>
+    · <strong>확장</strong>: A→B 폭을 되돌림 끝(C)에서 다시 투영해 다음 목표를 잡습니다. 1.272·1.618·2.618이 주요 목표입니다.<br>
+    · 엘리엇 연동: 2파는 1파의 38.2~61.8%, 3파는 1파의 161.8~261.8%, 4파는 3파의 38.2% 이내, 5파는 1파/3파 길이의 61.8~100%가 통계적으로 흔합니다.<br>
+    · 어디까지나 <strong>참고 기준</strong>입니다. 매물대·추세선과 함께 확인하고, 이탈 시 손절 기준을 먼저 정하세요.</div></div>`;
+  return h;
+}
+
+/* ---------- 차트 그리기 ---------- */
+function ewDraw() {
+  const wrap = $("ewChartWrap"), cv = $("ewCanvas"); if (!wrap || !cv) return;
+  const W = wrap.clientWidth || 800, H = wrap.clientHeight || 520, dpr = window.devicePixelRatio || 1;
+  cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+  const ctx = cv.getContext("2d"); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+  const c = EW.candles, n = c.length;
+  const msg = $("ewMsg");
+  if (n < 30) { msg.style.display = "flex"; msg.textContent = n ? "분석에는 최소 30개 이상의 봉이 필요합니다. (월봉은 5년 장기 데이터가 있어야 충분합니다)" : "데이터를 불러오는 중…"; return; }
+  msg.style.display = "none";
+  const mob = W < 640, padL = 8, padR = mob ? 66 : 92, padT = 30, padB = 28;
+  const pW = W - padL - padR, pH = H - padT - padB;
+  const vs = EW.vs, ve = EW.ve, span = ve - vs;
+  const i0 = Math.max(0, Math.floor(vs)), i1 = Math.min(n - 1, Math.ceil(ve));
+  const xAt = i => padL + (i - vs) / span * pW;
+  const sc = EW.tab === "wave" ? EW.scen[EW.sel] : null;
+  const cur = c[n - 1].close;
+  /* 가격 범위 */
+  let minV = Infinity, maxV = -Infinity;
+  for (let i = i0; i <= i1; i++) { minV = Math.min(minV, c[i].low); maxV = Math.max(maxV, c[i].high); }
+  const base0 = minV, base1 = maxV, sp0 = Math.max(1e-9, maxV - minV);
+  const inc = p => { if (p > base0 - sp0 * 0.6 && p < base1 + sp0 * 0.9) { minV = Math.min(minV, p); maxV = Math.max(maxV, p); } };
+  let fs = null;
+  if (sc) {
+    sc.pts.forEach(p => inc(p.p));
+    if (EW.tog.zone) sc.tg.zones.forEach(z => { inc(z.lo); inc(z.hi); });
+    sc.tg.lines.forEach(l => inc(l.p));
+    if (EW.tog.lines) { sc.tg.invalid && inc(sc.tg.invalid.p); sc.tg.confirm && inc(sc.tg.confirm.p); }
+  } else if (EW.tab === "fib") {
+    fs = ewFibSetup();
+    if (fs && !fs.waiting) fs.fib.levels.forEach(l => { if (EW.fib.showExt || l.kind === "ret") inc(l.p); });
+  }
+  const padV = (maxV - minV) * 0.07 || 1; minV -= padV; maxV += padV;
+  const yAt = v => padT + (maxV - v) / (maxV - minV) * pH;
+  const fmtAxis = v => ewFmt(v);
+
+  /* 격자 + 가격축 */
+  ctx.font = "11px sans-serif"; ctx.textBaseline = "middle";
+  const steps = 8;
+  for (let k = 0; k <= steps; k++) {
+    const v = minV + (maxV - minV) * k / steps, y = yAt(v);
+    ctx.strokeStyle = "#eef2f7"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(padL + pW, y); ctx.stroke();
+    ctx.fillStyle = "#64748b"; ctx.textAlign = "left"; ctx.fillText(fmtAxis(v), padL + pW + 6, y);
+  }
+  /* 날짜축 */
+  ctx.textAlign = "center"; ctx.textBaseline = "top"; ctx.fillStyle = "#64748b";
+  const every = Math.max(1, Math.round(span / (mob ? 4 : 8)));
+  for (let i = Math.ceil(vs); i <= Math.min(n - 1, ve); i += every) { if (i < 0) continue; const x = xAt(i); ctx.fillText(String(c[i].date).slice(EW.tf === "M" ? 0 : 2, 10), x, H - padB + 8); ctx.strokeStyle = "#f1f5f9"; ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + pH); ctx.stroke(); }
+
+  ctx.save(); ctx.beginPath(); ctx.rect(padL, padT, pW, pH); ctx.clip();
+  /* 피보나치 / 목표 구간(캔들 뒤) */
+  const rightX = padL + pW;
+  if (sc && EW.tog.zone) {
+    const lastX = Math.max(padL, xAt(sc.pts[sc.pts.length - 1].i));
+    sc.tg.zones.forEach((z, k) => {
+      const y1 = yAt(z.hi), y2 = yAt(z.lo);
+      const alpha = z.prob == null ? 0.12 : 0.08 + (z.prob / 100) * 0.34;
+      ctx.fillStyle = z.prob == null ? `rgba(100,116,139,${alpha})` : `rgba(124,58,237,${alpha})`;
+      ctx.fillRect(lastX, y1, rightX - lastX, Math.max(2, y2 - y1));
+      ctx.strokeStyle = "rgba(124,58,237,.55)"; ctx.setLineDash([4, 3]); ctx.lineWidth = 1; ctx.strokeRect(lastX, y1, rightX - lastX, Math.max(2, y2 - y1)); ctx.setLineDash([]);
+    });
+  }
+  if (EW.tab === "fib" && fs && !fs.waiting) {
+    const lv = fs.fib.levels, g = r => lv.find(l => l.kind === "ret" && l.r === r);
+    const band = (r1, r2, col) => { const a = g(r1), b = g(r2); if (a && b) { ctx.fillStyle = col; ctx.fillRect(padL, yAt(Math.max(a.p, b.p)), pW, Math.abs(yAt(a.p) - yAt(b.p))); } };
+    band(0.382, 0.618, "rgba(245,158,11,0.16)"); band(0.618, 0.786, "rgba(239,68,68,0.08)");
+  }
+  /* 캔들 */
+  const cw = Math.max(1.2, pW / span * 0.62);
+  for (let i = i0; i <= i1; i++) {
+    const d = c[i], up = d.close >= d.open, col = up ? "#e11d48" : "#2563eb", x = xAt(i);
+    ctx.strokeStyle = col; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(x, yAt(d.high)); ctx.lineTo(x, yAt(d.low)); ctx.stroke();
+    const y1 = yAt(Math.max(d.open, d.close)), y2 = yAt(Math.min(d.open, d.close));
+    ctx.fillStyle = up ? "#fff" : col; ctx.fillRect(x - cw / 2, y1, cw, Math.max(1, y2 - y1)); ctx.strokeRect(x - cw / 2, y1, cw, Math.max(1, y2 - y1));
+  }
+  /* 현재가선 */
+  ctx.strokeStyle = "#0f172a"; ctx.setLineDash([2, 3]); ctx.beginPath(); ctx.moveTo(padL, yAt(cur)); ctx.lineTo(rightX, yAt(cur)); ctx.stroke(); ctx.setLineDash([]);
+
+  if (sc) ewDrawScenario(ctx, sc, xAt, yAt, padL, rightX, pH, padT, mob);
+  if (EW.tab === "fib" && fs && !fs.waiting) ewDrawFib(ctx, fs, xAt, yAt, padL, rightX, mob);
+  if (EW.tab === "fib" && EW.fib.showEW && EW.scen[0]) ewDrawPolyOnly(ctx, EW.scen[0], xAt, yAt);
+  /* 크로스헤어 */
+  if (EW.hover >= 0 && EW.hover < n) { const x = xAt(EW.hover); ctx.strokeStyle = "rgba(15,23,42,.35)"; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(x, padT); ctx.lineTo(x, padT + pH); ctx.stroke(); ctx.setLineDash([]); }
+  ctx.restore();
+
+  /* 우측 가격 태그 */
+  ctx.textAlign = "left"; ctx.textBaseline = "middle"; ctx.font = "bold 11px sans-serif";
+  const tag = (v, bg, txt) => { const y = yAt(v); if (y < padT - 2 || y > padT + pH + 2) return; ctx.fillStyle = bg; ctx.fillRect(rightX + 2, y - 9, padR - 4, 18); ctx.fillStyle = "#fff"; ctx.fillText(txt || fmtAxis(v), rightX + 5, y); };
+  tag(cur, "#0f172a");
+  if (sc && EW.tog.lines) { sc.tg.invalid && tag(sc.tg.invalid.p, "#be123c"); sc.tg.confirm && tag(sc.tg.confirm.p, "#047857"); }
+  /* 상단 안내 */
+  ctx.textAlign = "left"; ctx.textBaseline = "top"; ctx.font = "bold 12px sans-serif"; ctx.fillStyle = "#3b0764";
+  const head = EW.tab === "wave" ? (sc ? `${sc.dir > 0 ? "▲ 상승 관점" : "▼ 하락 관점"} · ${sc.title}  (유력도 ${sc.prob}%)` : "파동 구조 미확정") : (fs && !fs.waiting ? `📐 피보나치 · ${fs.note}` : "📐 피보나치 · 차트에서 2점을 클릭하세요");
+  ctx.fillText(head.length > (mob ? 34 : 90) ? head.slice(0, mob ? 34 : 90) + "…" : head, padL + 6, 7);
+}
+function ewDrawPolyOnly(ctx, sc, xAt, yAt) {
+  ctx.strokeStyle = "rgba(124,58,237,.55)"; ctx.lineWidth = 2; ctx.setLineDash([6, 4]); ctx.beginPath();
+  sc.pts.forEach((p, k) => { const x = xAt(p.i), y = yAt(p.p); k ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); ctx.setLineDash([]);
+  const labs = ewWaveLabels(sc); ctx.font = "bold 11px sans-serif"; ctx.textAlign = "center"; ctx.fillStyle = "#7c3aed";
+  sc.pts.forEach((p, k) => { if (!k) return; const up = (sc.dir > 0) === (k % 2 === 1) && sc.kind !== "abc" ? true : false; ctx.fillText(labs[k], xAt(p.i), yAt(p.p) + (sc.kind === "abc" ? ((sc.dir > 0) === (k % 2 === 1) ? -12 : 12) : ((sc.dir > 0) === (k % 2 === 1) ? -12 : 12))); });
+}
+function ewDrawScenario(ctx, sc, xAt, yAt, padL, rightX, pH, padT, mob) {
+  const labs = ewWaveLabels(sc), c = EW.candles, n = c.length;
+  /* 채널 */
+  if (EW.tog.chan) sc.channels.forEach(ch => {
+    const slope = (ch.b.p - ch.a.p) / Math.max(1, ch.b.i - ch.a.i);
+    const x1 = ch.a.i, x2 = n - 1 + (EW.ve - n);
+    const yv = (i, ref) => ref.p + slope * (i - ref.i);
+    ctx.strokeStyle = "rgba(14,116,144,.75)"; ctx.lineWidth = 1.4; ctx.setLineDash([]);
+    ctx.beginPath(); ctx.moveTo(xAt(x1), yAt(yv(x1, ch.a))); ctx.lineTo(xAt(x2), yAt(yv(x2, ch.a))); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(xAt(ch.par.i), yAt(ch.par.p)); ctx.lineTo(xAt(x2), yAt(yv(x2, ch.par))); ctx.stroke();
+    ctx.fillStyle = "rgba(14,116,144,.07)"; ctx.beginPath(); ctx.moveTo(xAt(ch.par.i), yAt(ch.par.p)); ctx.lineTo(xAt(x2), yAt(yv(x2, ch.par))); ctx.lineTo(xAt(x2), yAt(yv(x2, ch.a))); ctx.lineTo(xAt(ch.par.i), yAt(yv(ch.par.i, ch.a))); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = "#0e7490"; ctx.font = "10px sans-serif"; ctx.textAlign = "left"; ctx.fillText(ch.label, xAt(ch.par.i) + 4, yAt(ch.par.p) - 8);
+  });
+  /* 무효화·확인선 + 목표선 */
+  const hline = (p, col, label, dash) => { const y = yAt(p); ctx.strokeStyle = col; ctx.lineWidth = 1.4; ctx.setLineDash(dash || [7, 4]); ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(rightX, y); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = col; ctx.font = "bold 11px sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "bottom"; ctx.fillText(label, padL + 6, y - 2); };
+  if (EW.tog.lines) {
+    sc.tg.invalid && hline(sc.tg.invalid.p, "#be123c", `✖ 무효화 ${ewFmt(sc.tg.invalid.p)}`);
+    sc.tg.confirm && hline(sc.tg.confirm.p, "#047857", `✔ 확인 ${ewFmt(sc.tg.confirm.p)}`);
+    sc.tg.warn && hline(sc.tg.warn.p, "#d97706", `⚠ 경계 ${ewFmt(sc.tg.warn.p)}`, [3, 3]);
+  }
+  sc.tg.lines.forEach(l => { const y = yAt(l.p); ctx.strokeStyle = "rgba(100,116,139,.65)"; ctx.lineWidth = 1; ctx.setLineDash([2, 3]); ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(rightX, y); ctx.stroke(); ctx.setLineDash([]); ctx.fillStyle = "#475569"; ctx.font = "10px sans-serif"; ctx.textAlign = "right"; ctx.textBaseline = "bottom"; ctx.fillText(`${l.label} ${ewFmt(l.p)}`, rightX - 4, y - 1); });
+  if (EW.tog.zone) {
+    ctx.textBaseline = "middle"; ctx.textAlign = "right";
+    sc.tg.zones.forEach(z => { const ym = (yAt(z.hi) + yAt(z.lo)) / 2; ctx.font = "bold 11px sans-serif"; ctx.fillStyle = "#4c1d95"; ctx.fillText(`${z.label}${z.prob != null ? ` · ${z.prob}%` : ""}`, rightX - 4, ym); });
+  }
+  /* 대안 카운트 */
+  if (EW.tog.alt) EW.scen.forEach((s, k) => {
+    if (k === EW.sel) return;
+    ctx.strokeStyle = s.dir > 0 ? "rgba(225,29,72,.35)" : "rgba(37,99,235,.35)"; ctx.lineWidth = 1.4; ctx.setLineDash([5, 4]); ctx.beginPath();
+    s.pts.forEach((p, j) => { const x = xAt(p.i), y = yAt(p.p); j ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke(); ctx.setLineDash([]);
+    const L = ewWaveLabels(s); ctx.font = "italic 10px sans-serif"; ctx.textAlign = "center"; ctx.fillStyle = "rgba(71,85,105,.8)"; ctx.textBaseline = "middle";
+    s.pts.forEach((p, j) => { if (!j) return; const high = (s.dir > 0) === (s.kind === "abc" ? j % 2 === 0 : j % 2 === 1); ctx.fillText(`(${L[j]})`, xAt(p.i), yAt(p.p) + (high ? -12 : 12)); });
+    const lp = s.pts[s.pts.length - 1]; ctx.textAlign = "left"; ctx.fillText(`대안${k} ${s.prob}%`, xAt(lp.i) + 8, yAt(lp.p) + (s.dir > 0 ? -2 : 2));
+  });
+  /* 세부 파동 */
+  if (EW.tog.sub && (sc.kind === "impulse" || sc.kind === "diag" || sc.kind === "abc")) {
+    const pct = (EW.res.degrees.find(d => d.k === sc.degree) || { pct: 0.05 }).pct;
+    for (let k = 1; k < sc.pts.length; k++) {
+      const a = sc.pts[k - 1], b = sc.pts[k]; const impulsive = sc.kind === "abc" ? (k === 1 || k === 3) : (k % 2 === 1);
+      const upLeg = b.p > a.p;
+      const subs = ewSubLabels(c, a.i, b.i, upLeg, pct, impulsive);
+      ctx.strokeStyle = "rgba(100,116,139,.55)"; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(xAt(a.i), yAt(a.p));
+      subs.forEach(s => ctx.lineTo(xAt(s.i), yAt(s.p))); ctx.stroke();
+      ctx.font = "italic bold 10px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillStyle = "#475569";
+      subs.forEach(s => { const hi = s.t === "H"; ctx.fillText(`(${s.label})`, xAt(s.i), yAt(s.p) + (hi ? -9 : 9)); });
+    }
+  }
+  /* 주 시나리오 선 + 라벨 */
+  ctx.strokeStyle = sc.dir > 0 ? "#7c3aed" : "#0f766e"; ctx.lineWidth = 2.4; ctx.setLineDash([]); ctx.beginPath();
+  sc.pts.forEach((p, k) => { const x = xAt(p.i), y = yAt(p.p); k ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
+  const lp = sc.pts[sc.pts.length - 1];
+  if (lp.i < n - 1) { ctx.setLineDash([5, 4]); ctx.strokeStyle = "rgba(15,23,42,.55)"; ctx.beginPath(); ctx.moveTo(xAt(lp.i), yAt(lp.p)); ctx.lineTo(xAt(n - 1), yAt(c[n - 1].close)); ctx.stroke(); ctx.setLineDash([]); }
+  ctx.textBaseline = "middle"; ctx.textAlign = "center";
+  sc.pts.forEach((p, k) => {
+    const x = xAt(p.i), y = yAt(p.p), lab = labs[k];
+    const high = sc.kind === "abc" || sc.kind === "triangle" ? ((sc.dir > 0) === (k % 2 === 0 ? false : true)) : ((sc.dir > 0) === (k % 2 === 1));
+    const isHigh = (sc.dir > 0) ? (k % 2 === 1) : (k % 2 === 0 ? false : false);
+    const up = ewPointIsHigh(sc, k);
+    const oy = up ? -16 : 16;
+    const col = k === 0 ? "#64748b" : (sc.kind === "abc" ? "#7c3aed" : (k % 2 === 1 ? "#1d4ed8" : "#ea580c"));
+    ctx.beginPath(); ctx.arc(x, y + oy, k === 0 ? 8 : 11, 0, Math.PI * 2); ctx.fillStyle = col; ctx.fill();
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.fillStyle = "#fff"; ctx.font = `bold ${k === 0 ? 10 : 12}px sans-serif`; ctx.fillText(lab, x, y + oy + 0.5);
+  });
+  /* 다음 파동 안내 */
+  const nextLab = sc.kind === "abc" ? (sc.m === 1 ? "B?" : sc.m === 2 ? "C?" : "1?") : sc.kind === "triangle" ? "E?" : (sc.m >= 5 ? "A?" : String(sc.m + 1) + "?");
+  ctx.fillStyle = "#0f172a"; ctx.font = "bold 12px sans-serif"; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+  ctx.fillText(`→ ${nextLab}`, xAt(n - 1) + 12, yAt(c[n - 1].close) + (ewPointIsHigh(sc, sc.pts.length) ? -14 : 14));
+}
+function ewPointIsHigh(sc, k) {
+  /* k번째 피벗이 고점인가? (0번은 반대편) */
+  const p0Low = sc.pts[0].p < sc.pts[1].p;
+  const isLow0 = p0Low; /* 0번 점이 저점이면 홀수 인덱스는 고점 */
+  return isLow0 ? (k % 2 === 1) : (k % 2 === 0);
+}
+function ewDrawFib(ctx, fs, xAt, yAt, padL, rightX, mob) {
+  const rows = fs.fib.levels.filter(l => EW.fib.showExt || l.kind === "ret");
+  const colOf = r => r === 0.618 ? "#d97706" : r === 0.5 ? "#7c3aed" : r === 0.382 ? "#059669" : r === 0.786 ? "#dc2626" : "#64748b";
+  rows.forEach(l => {
+    const y = yAt(l.p), strong = l.kind === "ret" && [0.382, 0.5, 0.618, 0.786].includes(l.r);
+    ctx.strokeStyle = l.kind === "ext" ? "#0e7490" : colOf(l.r); ctx.lineWidth = strong ? 1.6 : 1; ctx.setLineDash(l.kind === "ext" ? [6, 3] : []);
+    ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(rightX, y); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = l.kind === "ext" ? "#0e7490" : colOf(l.r); ctx.font = `${strong ? "bold " : ""}11px sans-serif`; ctx.textAlign = "left"; ctx.textBaseline = "bottom";
+    ctx.fillText(`${l.kind === "ret" ? "" : "×"}${l.r} · ${ewFmt(l.p)}`, padL + 6, y - 1);
+  });
+  if (EW.fib.showConf) ewConfluenceSet(fs).forEach(g => { const y = yAt(g.p); ctx.fillStyle = "rgba(245,158,11,.9)"; ctx.font = "bold 13px sans-serif"; ctx.textAlign = "right"; ctx.textBaseline = "middle"; ctx.fillText("★".repeat(Math.min(3, g.n)), rightX - 6, y); });
+  /* 앵커 표시 */
+  const pts = [["A", fs.a], ["B", fs.b]]; if (fs.c3) pts.push(["C", fs.c3]);
+  ctx.strokeStyle = "#0f172a"; ctx.lineWidth = 2; ctx.beginPath(); pts.forEach(([_, p], k) => { const x = xAt(p.i), y = yAt(p.p); k ? ctx.lineTo(x, y) : ctx.moveTo(x, y); }); ctx.stroke();
+  ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  pts.forEach(([t, p]) => { const x = xAt(p.i), y = yAt(p.p); ctx.beginPath(); ctx.arc(x, y, 11, 0, Math.PI * 2); ctx.fillStyle = "#0f172a"; ctx.fill(); ctx.fillStyle = "#fff"; ctx.font = "bold 12px sans-serif"; ctx.fillText(t, x, y + 0.5); });
+  EW.fib.manual.forEach((p, k) => { if (EW.fib.anchor !== "manual" || fs.a === p) return; });
+}
+
+/* ---------- 이벤트 ---------- */
+let EW_BOUND = false;
+function ewBindOnce() {
+  if (EW_BOUND) return; EW_BOUND = true;
+  const cv = $("ewCanvas");
+  const idxAt = ev => {
+    const r = cv.getBoundingClientRect(), W = r.width, padL = 8, padR = W < 640 ? 66 : 92, pW = W - padL - padR;
+    return EW.vs + ((ev.clientX - r.left) - padL) / pW * (EW.ve - EW.vs);
+  };
+  cv.addEventListener("wheel", ev => { ev.preventDefault(); ewZoom(ev.deltaY > 0 ? 1.15 : 0.87, idxAt(ev)); }, { passive: false });
+  cv.addEventListener("pointerdown", ev => { EW.drag = { x: ev.clientX, vs: EW.vs, ve: EW.ve, moved: false }; cv.setPointerCapture(ev.pointerId); });
+  cv.addEventListener("pointermove", ev => {
+    const n = EW.candles.length; if (!n) return;
+    if (EW.drag) {
+      const dx = ev.clientX - EW.drag.x; if (Math.abs(dx) > 3) EW.drag.moved = true;
+      const r = cv.getBoundingClientRect(), pW = r.width - 8 - (r.width < 640 ? 66 : 92);
+      const di = -dx / pW * (EW.drag.ve - EW.drag.vs);
+      EW.vs = EW.drag.vs + di; EW.ve = EW.drag.ve + di;
+    }
+    const hi = Math.round(idxAt(ev)); EW.hover = hi;
+    const d = EW.candles[hi];
+    $("ewHover").innerHTML = d ? `${String(d.date).slice(0, 10)} · 시 ${ewFmt(d.open)} 고 ${ewFmt(d.high)} 저 ${ewFmt(d.low)} 종 ${ewFmt(d.close)}${typeof d.rsi === "number" ? ` · RSI ${d.rsi.toFixed(0)}` : ""}` : "";
+    ewDraw();
+  });
+  cv.addEventListener("pointerup", ev => {
+    const moved = EW.drag && EW.drag.moved; EW.drag = null;
+    if (!moved && EW.tab === "fib" && EW.fib.picking) {
+      const i = Math.max(0, Math.min(EW.candles.length - 1, Math.round(idxAt(ev))));
+      const d = EW.candles[i];
+      /* 고가/저가 중 클릭 위치에 가까운 쪽 선택 */
+      const r = cv.getBoundingClientRect(); const yRel = ev.clientY - r.top;
+      const hiY = ewYOf(d.high), loY = ewYOf(d.low);
+      const pickHigh = Math.abs(yRel - hiY) < Math.abs(yRel - loY);
+      EW.fib.manual.push({ i, p: pickHigh ? d.high : d.low });
+      if (EW.fib.manual.length >= 2) EW.fib.picking = false;
+      ewRenderToolbar(); ewRenderPanels(); ewDraw();
+    }
+  });
+  cv.addEventListener("pointerleave", () => { EW.hover = -1; $("ewHover").innerHTML = ""; ewDraw(); });
+  $("ewClose").addEventListener("click", ewClose);
+  document.querySelectorAll("#ewTabs button").forEach(b => b.addEventListener("click", () => { EW.tab = b.dataset.ewtab; ewReload(false); }));
+  document.querySelectorAll("#ewTfs button").forEach(b => b.addEventListener("click", () => { EW.tf = b.dataset.tf; EW.sel = 0; ewReload(true); }));
+  $("ewSymBtn").addEventListener("click", () => loadStock($("ewSym").value, false));
+  $("ewSym").addEventListener("keydown", e => { if (e.key === "Enter") loadStock($("ewSym").value, false); });
+  window.addEventListener("resize", () => { if (EW.open) ewDraw(); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && EW.open) ewClose(); });
+}
+function ewYOf(price) {
+  /* 클릭 위치 판단용(근사): 현재 캔버스 y 변환 재계산 */
+  const cv = $("ewCanvas"), H = cv.getBoundingClientRect().height, padT = 30, padB = 28, pH = H - padT - padB;
+  const c = EW.candles, i0 = Math.max(0, Math.floor(EW.vs)), i1 = Math.min(c.length - 1, Math.ceil(EW.ve));
+  let mn = Infinity, mx = -Infinity; for (let i = i0; i <= i1; i++) { mn = Math.min(mn, c[i].low); mx = Math.max(mx, c[i].high); }
+  const pv = (mx - mn) * 0.07 || 1; mn -= pv; mx += pv; return padT + (mx - price) / (mx - mn) * pH;
+}
+/* 종목이 바뀌면 열려 있는 분석도 갱신 */
+(function hookLoadStock() {
+  const orig = window.loadStock;
+  window.loadStock = async function () {
+    const r = await orig.apply(this, arguments);
+    if (EW.open) { EW.sel = 0; ewReload(true); await ewFetchLong(); if (EW.open) ewReload(false); }
+    return r;
+  };
+})();
+
   </script>
 </body>
 </html>
